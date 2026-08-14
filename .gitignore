@@ -1,0 +1,611 @@
+# ====================
+# 操作系统文件
+# ====================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.exe
+*.dll
+*.sys
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Linux
+*~
+.directory
+*.swp
+*.swo
+*.swo.*
+*.tmp
+*.temp
+
+# ====================
+# 开发工具和IDE
+# ====================
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Visual Studio
+*.sln.docstates
+*.user
+*.suo
+*.cache
+*.ilk
+*.log
+*.obj
+*.pch
+*.pdb
+*.idb
+*.ipdb
+*.tlb
+*.tli
+*.tlh
+*.tmp_proj
+*.vsp
+*.vspx
+*.vspscc
+*.vssscc
+.vs/
+_ReSharper*/
+*.resharper
+[Bb]in/
+[Dd]ebug*/
+[Rr]elease*/
+[Rr]eleases*/
+
+# JetBrains IDEs (IntelliJ, WebStorm, PyCharm, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+*.class
+*.ctxt
+*.diff
+*.patch
+*.orig
+*.log
+*.bak
+*.old
+*.rej
+.idea/caches/
+.idea/codeStyles/
+.idea/dictionaries/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/shelf/
+.idea/tasks.xml
+.idea/dataSources/
+.idea/dataSources.ids
+.idea/sqlDataSources.xml
+.idea/datasource.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/encodings.xml
+.idea/artifacts/
+.idea/gradle.xml
+.idea/maven.xml
+.idea/navEditor.xml
+.idea/runConfigurations/
+.idea/vcs.xml
+.idea/remote-targets.xml
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*.swo
+*.lock
+.myeclipse/
+
+# NetBeans
+nbproject/
+nb-configuration.xml
+build/
+dist/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+.sublime/
+*.stTheme
+*.sublime-settings
+*.sublime-menu
+
+# Vim
+*.swp
+*.swo
+*~
+.merge_file*
+*.un~
+*.orig
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+
+# ====================
+# 依赖管理
+# ====================
+
+# Node.js / npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.npm
+.yarn/
+.yarnrc
+.yarn-integrity
+.yarn-metadata.json
+.pnpm-debug.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+*.so
+*.pyd
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+*.egg-info/
+dist/
+build/
+*.egg
+.pip-cache/
+.pytest_cache/
+
+# Ruby
+*.gem
+*.rbc
+/.bundle/
+/vendor/bundle/
+/lib/bundler/man/
+Gemfile.lock
+.bundle/
+.ruby-version
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+.idea/
+.classpath
+.project
+.settings/
+bin/
+build/
+
+# PHP
+*.log
+*.sql
+*.sqlite
+composer.phar
+vendor/
+composer.lock
+/.phpunit.result.cache
+*.cache
+*.compiled
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+go.sum
+*.mod
+go.work
+go.work.sum
+/bin/
+/dist/
+/build/
+
+# Rust
+target/
+Cargo.lock
+*.rs.bk
+*.pdb
+*.exp
+*.lib
+*.ilk
+*.pch
+*.idb
+*.ipdb
+
+# ====================
+# 前端/Web开发
+# ====================
+
+# Build outputs
+dist/
+build/
+out/
+*.min.js
+*.min.css
+*.bundle.js
+*.bundle.css
+*.chunk.js
+*.chunk.css
+
+# CSS preprocessors
+.sass-cache/
+*.css.map
+*.scss.map
+*.less.map
+*.sass.map
+
+# Assets
+*.log
+*.sln
+*.csproj
+*.vcxproj
+*.fsproj
+
+# ====================
+# 数据库
+# ====================
+
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.ldb
+*.frm
+*.opt
+*.trg
+*.trn
+*.ibd
+*.MYD
+*.MYI
+*.frm
+*.opt
+*.trn
+*.trg
+*.isl
+*.myd
+*.myi
+*.ib_logfile*
+
+# ====================
+# 日志和临时文件
+# ====================
+
+logs/
+*.log
+*.pid
+*.seed
+*.pid.lock
+*.backup
+*.bak
+*.old
+*.tmp
+*.temp
+*.cache
+*.cached
+*.lock
+*.lock.*
+*.aux
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.synctex.gz
+*.toc
+
+# ====================
+# 配置文件（敏感信息）
+# ====================
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+*.env.local
+*.env.*.local
+
+# Secrets and keys
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+*.cer
+*.der
+*.jks
+*.keystore
+*.truststore
+secrets/
+secrets.yaml
+*.secret
+*.encrypted
+
+# Config files with sensitive data
+config.local.*
+local.*.json
+*.local.json
+*.local.yaml
+*.local.yml
+*.private.json
+*.private.yaml
+*.secret.json
+
+# ====================
+# Docker
+# ====================
+
+docker-compose.override.yml
+docker-compose.override.yaml
+.dockerignore
+*.dockerignore
+Dockerfile.*
+*.Dockerfile
+.docker/
+.dockerenv
+
+# ====================
+# 测试和覆盖率
+# ====================
+
+coverage/
+coverage.*
+*.coverdata
+.nyc_output/
+*.lcov
+*.gcov
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+*.cov
+*.coverage
+test-report/
+test-reports/
+junit.xml
+pytest.xml
+*.test.js
+*.test.ts
+*.spec.js
+*.spec.ts
+
+# ====================
+# 压缩文件和归档
+# ====================
+
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.tar.*
+*.tgz
+*.zip
+*.cab
+*.msi
+*.msix
+*.deb
+*.rpm
+
+# ====================
+# 其他
+# ====================
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.tfstate.lock.info
+
+# Kubernetes
+*.kubeconfig
+*.kubeconfig.*
+kubeconfig
+kubeconfig.*
+*.secret.yaml
+*.secret.yml
+secrets/
+helm/secrets/
+helm/*/secrets/
+
+# Ansible
+*.retry
+*.vault
+*.vault.*
+*.vault.yml
+*.vault.yaml
+
+# SSH keys
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.pub
+
+# GPG
+*.gpg
+*.asc
+
+# ====================
+# 特定框架和工具
+# ====================
+
+# React Native
+.idea/
+.buckd/
+.keystore
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+project.xcworkspace/
+xcuserdata/
+DerivedData/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+# Android
+*.apk
+*.ap_
+*.dex
+*.class
+gen/
+bin/
+obj/
+libs/
+gradle/
+local.properties
+*.keystore
+*.jks
+*.aar
+*.lock
+
+# iOS
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
+Pods/
+Podfile.lock
+Carthage/
+Carthage/Build
+
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.unitypackage
+*.csproj
+*.pid
+*.userprefs
+*.sln
+*.uproject
+*.uasset
+*.umap
+*.ushader
+
+# ====================
+# 文档和资源
+# ====================
+
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.epub
+*.mobi
+*.ai
+*.psd
+*.tiff
+*.bmp
+
+# Backup files
+*~
+*.backup
+*.bak
+*.old
+*.orig
+*.rej
+*.diff
+*.patch
+*.tmp
+*.temp
+
+.idea/
+.pytest_cache/
+.report_work/
+.venv/
+_pycache_/

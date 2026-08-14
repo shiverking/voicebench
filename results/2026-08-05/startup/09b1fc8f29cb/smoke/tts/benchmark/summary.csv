@@ -1,0 +1,6 @@
+﻿task,backend,concurrency,metric,count,mean,p95,success_count,failure_count,error_rate,timeout_rate,cer,omni_accuracy,throughput_rps,client_valid,invalid_reasons
+tts,bailian,1,audio_duration_ms,1,3520.0,3520.0,1,0,0.0,0.0,,,0.42845114397312345,True,
+tts,bailian,1,post_commit_ttft_ms,1,157.3005,157.3005,1,0,0.0,0.0,,,0.42845114397312345,True,
+tts,bailian,1,request_latency_ms,1,1143.3144,1143.3144,1,0,0.0,0.0,,,0.42845114397312345,True,
+tts,bailian,1,rtf,1,0.32478894886363635,0.32478894886363635,1,0,0.0,0.0,,,0.42845114397312345,True,
+tts,bailian,1,ttft_ms,1,309.7098,309.7098,1,0,0.0,0.0,,,0.42845114397312345,True,

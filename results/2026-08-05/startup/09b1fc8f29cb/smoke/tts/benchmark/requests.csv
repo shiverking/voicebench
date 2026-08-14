@@ -1,0 +1,2 @@
+﻿request_id,sample_id,task,status,error_stage,error_code,error_message,output_text,output_state,output_pcm_bytes,output_sample_rate,audio_duration_ms,post_commit_ttft_ms,request_latency_ms,rtf,ttft_ms
+c1-wave-1-0000,audio-latency-tts-0000,tts,success,,,,,,168960,24000,3520.0,157.3005,1143.3144,0.32478894886363635,309.7098

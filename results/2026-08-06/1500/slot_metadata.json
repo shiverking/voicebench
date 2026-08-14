@@ -1,0 +1,33 @@
+{
+  "status": "completed_with_observations",
+  "phase": "scheduled",
+  "slot": "1500",
+  "tasks": [
+    "asr",
+    "tts",
+    "omni"
+  ],
+  "deployment_fingerprint": "09b1fc8f29cbd59445eccd5d2b2352049a2bbde5cdce3986bc208e0444186853",
+  "expected_load_label": "unknown",
+  "load_evidence": "none",
+  "started_at": "2026-08-06T07:00:00.001135+00:00",
+  "observations": [
+    "asr: c1: client invalid: frame drift P95 15.198 ms > 15.000 ms",
+    "asr: c16: attempts=112, successes=111, failures=1, timeouts=0, target_successes=112",
+    "tts: c4: attempts=132, successes=102, failures=30, timeouts=0, target_successes=100",
+    "tts: c8: attempts=200, successes=78, failures=122, timeouts=0, target_successes=104",
+    "tts: c16: attempts=208, successes=39, failures=169, timeouts=0, target_successes=112",
+    "omni: c1: attempts=200, successes=57, failures=143, timeouts=0, target_successes=100",
+    "omni: c1: client invalid: frame drift P95 15.036 ms > 15.000 ms",
+    "omni: c2: attempts=200, successes=0, failures=200, timeouts=0, target_successes=100",
+    "omni: c2: no latency metrics because no request succeeded",
+    "omni: c4: attempts=200, successes=0, failures=200, timeouts=0, target_successes=100",
+    "omni: c4: no latency metrics because no request succeeded",
+    "omni: c8: attempts=200, successes=0, failures=200, timeouts=0, target_successes=104",
+    "omni: c8: no latency metrics because no request succeeded",
+    "omni: c16: attempts=208, successes=0, failures=208, timeouts=0, target_successes=112",
+    "omni: c16: no latency metrics because no request succeeded"
+  ],
+  "finished_at": "2026-08-06T07:45:55.159959+00:00",
+  "accepted_with_observations": true
+}

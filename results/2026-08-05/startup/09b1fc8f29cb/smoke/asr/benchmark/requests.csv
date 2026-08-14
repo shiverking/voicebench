@@ -1,0 +1,2 @@
+﻿request_id,sample_id,task,status,error_stage,error_code,error_message,output_text,output_state,output_pcm_bytes,output_sample_rate,cer,confirmed_ttft_ms,provisional_ttft_ms,request_latency_ms,tail_latency_ms,ttft_ms
+c1-wave-1-0000,audio-latency-asr-0000,asr,success,,,,一键上云好像只支持极少部分APP。,,0,0,0.1111111111111111,3952.6524,450.2582,3985.696,221.9057,450.2582

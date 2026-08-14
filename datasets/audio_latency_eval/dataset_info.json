@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-08-05T08:20:39.191046+00:00",
+  "source_archives": {
+    "asr_tts": {
+      "path": "D:\\Downloads\\src\\src\\audio-latency-eval\\20260729_audio_latency_eval_datasets\\asr_tts.zip",
+      "sha256": "b501b316811b9ba3e62dccbc5440943eb0e9463126aa830cb5a214ec9adcd934"
+    },
+    "omni": {
+      "path": "D:\\Downloads\\src\\src\\audio-latency-eval\\20260729_audio_latency_eval_datasets\\omni.zip",
+      "sha256": "797b2dcef07202481e5707343c5efdd4fc294b8b7df6c92c45909745cfdc41f9"
+    }
+  },
+  "manifest": "D:\\Downloads\\src\\src\\datasets\\audio_latency_eval\\manifest.jsonl",
+  "manifest_sha256": "ed0f4a110f1be65b396768776d2b68d7dc488fb99ab70bfdd5b209acbff482a8",
+  "counts": {
+    "asr": 100,
+    "tts": 100,
+    "omni": 100
+  },
+  "asr_endpoint_origin": "audio_end",
+  "omni_accuracy_available": false
+}

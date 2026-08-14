@@ -1,0 +1,741 @@
+﻿request_id,sample_id,task,status,error_stage,error_code,error_message,output_text,output_state,output_pcm_bytes,output_sample_rate,audio_duration_ms,post_commit_ttft_ms,request_latency_ms,rtf,ttft_ms
+c1-wave-1-0000,audio-latency-tts-0002,tts,success,,,,,,176640,24000,3680.0,146.5581,1174.9081,0.3192333967391304,298.3672
+c1-wave-2-0000,audio-latency-tts-0003,tts,success,,,,,,134400,24000,2800.0,196.0176,946.8638,0.33812257142857144,308.5542
+c1-wave-3-0000,audio-latency-tts-0004,tts,success,,,,,,145920,24000,3040.0,251.6374,1057.4291,0.3474043092105263,360.7475
+c1-wave-4-0000,audio-latency-tts-0005,tts,success,,,,,,122880,24000,2560.0,164.0026,919.1313,0.358991796875,278.9281
+c1-wave-5-0000,audio-latency-tts-0006,tts,success,,,,,,99840,24000,2080.0,209.7855,748.0707,0.35959264423076925,274.1885
+c1-wave-6-0000,audio-latency-tts-0007,tts,success,,,,,,226560,24000,4720.0,198.5121,1505.2917,0.3188810381355932,359.4167
+c1-wave-7-0000,audio-latency-tts-0008,tts,success,,,,,,80640,24000,1680.0,233.3615,637.5476,0.37938892857142853,294.8946
+c1-wave-8-0000,audio-latency-tts-0009,tts,success,,,,,,42240,24000,880.0,299.4117,447.7843,0.5084206818181818,299.4331
+c1-wave-9-0000,audio-latency-tts-0010,tts,success,,,,,,88320,24000,1840.0,215.0816,684.587,0.37142989130434784,272.3283
+c1-wave-10-0000,audio-latency-tts-0011,tts,success,,,,,,134400,24000,2800.0,167.5263,930.7037,0.3323655714285714,276.1714
+c1-wave-11-0000,audio-latency-tts-0012,tts,success,,,,,,184320,24000,3840.0,122.7209,1219.8721,0.31764940104166667,275.8336
+c1-wave-12-0000,audio-latency-tts-0013,tts,success,,,,,,165120,24000,3440.0,163.4853,1102.3131,0.3197419476744186,278.2856
+c1-wave-13-0000,audio-latency-tts-0014,tts,success,,,,,,241920,24000,5040.0,136.1542,1537.3376,0.3050139880952381,289.5901
+c1-wave-14-0000,audio-latency-tts-0015,tts,success,,,,,,69120,24000,1440.0,227.3516,579.9119,0.40227187499999995,293.7022
+c1-wave-15-0000,audio-latency-tts-0016,tts,success,,,,,,176640,24000,3680.0,123.2503,1180.6066,0.3207900815217391,283.1292
+c1-wave-16-0000,audio-latency-tts-0017,tts,success,,,,,,234240,24000,4880.0,141.714,1488.6392,0.3050315368852459,304.7665
+c1-wave-17-0000,audio-latency-tts-0018,tts,success,,,,,,88320,24000,1840.0,240.555,682.2397,0.37071673913043474,304.3695
+c1-wave-18-0000,audio-latency-tts-0019,tts,success,,,,,,99840,24000,2080.0,219.5714,762.031,0.3663178846153846,333.621
+c1-wave-19-0000,audio-latency-tts-0020,tts,success,,,,,,134400,24000,2800.0,199.4381,956.8598,0.3417003928571429,301.1397
+c1-wave-20-0000,audio-latency-tts-0021,tts,success,,,,,,172800,24000,3600.0,149.2646,1138.5725,0.31623666666666667,313.2828
+c1-wave-21-0000,audio-latency-tts-0022,tts,success,,,,,,65280,24000,1360.0,234.2137,556.1213,0.4085140441176471,294.717
+c1-wave-22-0000,audio-latency-tts-0023,tts,success,,,,,,142080,24000,2960.0,194.8927,980.5681,0.33124652027027024,308.8757
+c1-wave-23-0000,audio-latency-tts-0024,tts,success,,,,,,261120,24000,5440.0,153.2786,1658.8318,0.30490821691176473,317.3675
+c1-wave-24-0000,audio-latency-tts-0025,tts,success,,,,,,80640,24000,1680.0,242.3952,648.8219,0.38617434523809524,302.0388
+c1-wave-25-0000,audio-latency-tts-0026,tts,success,,,,,,142080,24000,2960.0,268.0302,1067.3981,0.360544222972973,374.0629
+c1-wave-26-0000,audio-latency-tts-0027,tts,success,,,,,,176640,24000,3680.0,129.1149,1167.1655,0.3171403260869565,292.1812
+c1-wave-27-0000,audio-latency-tts-0028,tts,success,,,,,,53760,24000,1120.0,239.7634,481.8312,0.4301221428571429,296.3231
+c1-wave-28-0000,audio-latency-tts-0029,tts,success,,,,,,138240,24000,2880.0,129.6374,963.4448,0.3344620833333333,280.4678
+c1-wave-29-0000,audio-latency-tts-0030,tts,success,,,,,,57600,24000,1200.0,242.8125,523.4181,0.4360994166666667,294.0034
+c1-wave-30-0000,audio-latency-tts-0031,tts,success,,,,,,130560,24000,2720.0,173.5395,916.7221,0.3370154779411765,278.9063
+c1-wave-31-0000,audio-latency-tts-0032,tts,success,,,,,,222720,24000,4640.0,135.7209,1433.7638,0.30897987068965516,290.9693
+c1-wave-32-0000,audio-latency-tts-0033,tts,success,,,,,,130560,24000,2720.0,168.0832,905.1876,0.33274463235294116,269.8851
+c1-wave-33-0000,audio-latency-tts-0034,tts,success,,,,,,161280,24000,3360.0,124.9518,1083.9187,0.32256613095238096,277.6063
+c1-wave-34-0000,audio-latency-tts-0035,tts,success,,,,,,107520,24000,2240.0,234.1631,791.5058,0.35331098214285717,298.1929
+c1-wave-35-0000,audio-latency-tts-0036,tts,success,,,,,,119040,24000,2480.0,208.9464,870.8423,0.350088185483871,315.9027
+c1-wave-36-0000,audio-latency-tts-0037,tts,success,,,,,,153600,24000,3200.0,191.9333,1081.9497,0.33807365625,307.0497
+c1-wave-37-0000,audio-latency-tts-0038,tts,success,,,,,,119040,24000,2480.0,176.8113,853.6378,0.34416024193548383,278.7093
+c1-wave-38-0000,audio-latency-tts-0039,tts,success,,,,,,72960,24000,1520.0,203.0802,589.5322,0.38773427631578944,262.7438
+c1-wave-39-0000,audio-latency-tts-0040,tts,success,,,,,,161280,24000,3360.0,184.9578,1074.7384,0.31981008928571425,294.5068
+c1-wave-40-0000,audio-latency-tts-0041,tts,success,,,,,,172800,24000,3600.0,211.8864,1170.3221,0.32430000000000003,313.4695
+c1-wave-41-0000,audio-latency-tts-0042,tts,success,,,,,,72960,24000,1520.0,246.4885,625.0112,0.4111449342105263,304.0381
+c1-wave-42-0000,audio-latency-tts-0043,tts,success,,,,,,172800,24000,3600.0,163.1628,1143.2317,0.3175377222222222,326.0688
+c1-wave-43-0000,audio-latency-tts-0044,tts,success,,,,,,115200,24000,2400.0,165.4511,835.6256,0.34814354166666667,278.4756
+c1-wave-44-0000,audio-latency-tts-0045,tts,success,,,,,,76800,24000,1600.0,241.6099,632.2413,0.39504174999999997,294.5879
+c1-wave-45-0000,audio-latency-tts-0046,tts,success,,,,,,188160,24000,3920.0,110.6722,1194.0164,0.3045653571428571,263.3469
+c1-wave-46-0000,audio-latency-tts-0047,tts,success,,,,,,99840,24000,2080.0,230.6642,758.0753,0.3644116826923077,282.9509
+c1-wave-47-0000,audio-latency-tts-0048,tts,success,,,,,,126720,24000,2640.0,209.5429,921.684,0.34909541666666666,319.8634
+c1-wave-48-0000,audio-latency-tts-0049,tts,success,,,,,,84480,24000,1760.0,226.3124,654.0863,0.37156795454545455,277.1163
+c1-wave-49-0000,audio-latency-tts-0050,tts,success,,,,,,96000,24000,2000.0,237.3542,747.3594,0.37365879999999996,291.2628
+c1-wave-50-0000,audio-latency-tts-0051,tts,success,,,,,,72960,24000,1520.0,232.2127,610.9086,0.4018398684210526,285.4502
+c1-wave-51-0000,audio-latency-tts-0052,tts,success,,,,,,88320,24000,1840.0,273.5777,710.045,0.3858364673913044,329.865
+c1-wave-52-0000,audio-latency-tts-0053,tts,success,,,,,,130560,24000,2720.0,200.1237,960.4059,0.35302566176470584,306.5659
+c1-wave-53-0000,audio-latency-tts-0054,tts,success,,,,,,69120,24000,1440.0,250.0264,572.8914,0.3977586805555556,315.4495
+c1-wave-54-0000,audio-latency-tts-0055,tts,success,,,,,,192000,24000,4000.0,149.3454,1264.9785,0.316213675,300.6735
+c1-wave-55-0000,audio-latency-tts-0056,tts,success,,,,,,84480,24000,1760.0,232.0086,678.4371,0.3854319886363637,291.1447
+c1-wave-56-0000,audio-latency-tts-0057,tts,success,,,,,,145920,24000,3040.0,189.2191,1032.5822,0.33961914473684207,301.1677
+c1-wave-57-0000,audio-latency-tts-0058,tts,success,,,,,,122880,24000,2560.0,164.1783,878.808,0.343212890625,278.4118
+c1-wave-58-0000,audio-latency-tts-0059,tts,success,,,,,,161280,24000,3360.0,172.4553,1081.0724,0.32171113095238096,324.5192
+c1-wave-59-0000,audio-latency-tts-0060,tts,success,,,,,,157440,24000,3280.0,212.0572,1088.0596,0.3316894207317073,314.1228
+c1-wave-60-0000,audio-latency-tts-0061,tts,success,,,,,,241920,24000,5040.0,133.6408,1531.8369,0.3039010714285714,297.1916
+c1-wave-61-0000,audio-latency-tts-0062,tts,success,,,,,,115200,24000,2400.0,172.6779,833.8403,0.34738454166666666,285.8247
+c1-wave-62-0000,audio-latency-tts-0063,tts,success,,,,,,180480,24000,3760.0,190.5593,1174.4984,0.3123342021276596,296.8976
+c1-wave-63-0000,audio-latency-tts-0064,tts,success,,,,,,99840,24000,2080.0,199.745,752.8492,0.36191110576923075,310.2997
+c1-wave-64-0000,audio-latency-tts-0065,tts,success,,,,,,111360,24000,2320.0,188.0821,816.422,0.35186965517241375,303.0697
+c1-wave-65-0000,audio-latency-tts-0066,tts,success,,,,,,138240,24000,2880.0,172.0479,954.4956,0.3313893402777778,282.9159
+c1-wave-66-0000,audio-latency-tts-0067,tts,success,,,,,,107520,24000,2240.0,178.5243,807.3441,0.3603765178571428,290.7944
+c1-wave-67-0000,audio-latency-tts-0068,tts,success,,,,,,134400,24000,2800.0,155.6032,935.1794,0.3339531785714286,271.3476
+c1-wave-68-0000,audio-latency-tts-0069,tts,success,,,,,,119040,24000,2480.0,133.3477,855.1692,0.34478955645161286,284.3611
+c1-wave-69-0000,audio-latency-tts-0070,tts,success,,,,,,165120,24000,3440.0,165.1343,1130.3697,0.3285655813953488,318.0853
+c1-wave-70-0000,audio-latency-tts-0071,tts,success,,,,,,165120,24000,3440.0,222.9963,1163.2134,0.3380982848837209,328.5874
+c1-wave-71-0000,audio-latency-tts-0072,tts,success,,,,,,130560,24000,2720.0,195.4843,928.6186,0.3413658088235294,307.4171
+c1-wave-72-0000,audio-latency-tts-0073,tts,success,,,,,,115200,24000,2400.0,173.5543,821.8917,0.3420424166666667,275.4966
+c1-wave-73-0000,audio-latency-tts-0074,tts,success,,,,,,188160,24000,3920.0,124.0985,1234.951,0.3149996428571429,275.0205
+c1-wave-74-0000,audio-latency-tts-0075,tts,success,,,,,,126720,24000,2640.0,204.7602,888.0365,0.3363090151515152,309.7698
+c1-wave-75-0000,audio-latency-tts-0076,tts,success,,,,,,188160,24000,3920.0,122.1569,1220.1271,0.3112241836734694,273.4686
+c1-wave-76-0000,audio-latency-tts-0077,tts,success,,,,,,111360,24000,2320.0,370.0366,1022.8784,0.44042633620689653,485.8291
+c1-wave-77-0000,audio-latency-tts-0078,tts,success,,,,,,176640,24000,3680.0,131.1205,1176.4184,0.3193545923913043,296.0132
+c1-wave-78-0000,audio-latency-tts-0079,tts,success,,,,,,138240,24000,2880.0,168.811,968.835,0.33634475694444443,276.9391
+c1-wave-79-0000,audio-latency-tts-0080,tts,success,,,,,,119040,24000,2480.0,201.9714,877.555,0.3535568951612903,307.8506
+c1-wave-80-0000,audio-latency-tts-0081,tts,success,,,,,,199680,24000,4160.0,128.078,1288.4628,0.3097100480769231,281.054
+c1-wave-81-0000,audio-latency-tts-0082,tts,success,,,,,,107520,24000,2240.0,193.3871,794.5465,0.3546820982142857,302.5804
+c1-wave-82-0000,audio-latency-tts-0083,tts,success,,,,,,111360,24000,2320.0,159.2611,791.3629,0.3410606034482758,273.1967
+c1-wave-83-0000,audio-latency-tts-0084,tts,success,,,,,,69120,24000,1440.0,309.8161,593.026,0.4117498611111111,309.8324
+c1-wave-84-0000,audio-latency-tts-0085,tts,success,,,,,,153600,24000,3200.0,197.8463,1054.6764,0.3295595,309.7812
+c1-wave-85-0000,audio-latency-tts-0086,tts,success,,,,,,76800,24000,1600.0,279.0428,629.6392,0.393455375,344.22
+c1-wave-86-0000,audio-latency-tts-0087,tts,success,,,,,,88320,24000,1840.0,272.3692,695.5194,0.37796119565217395,323.782
+c1-wave-87-0000,audio-latency-tts-0088,tts,success,,,,,,80640,24000,1680.0,230.5637,639.658,0.38069803571428573,284.7676
+c1-wave-88-0000,audio-latency-tts-0089,tts,success,,,,,,199680,24000,4160.0,159.4765,1301.5615,0.31286728365384614,313.7211
+c1-wave-89-0000,audio-latency-tts-0090,tts,success,,,,,,195840,24000,4080.0,115.7505,1258.0861,0.3083436274509804,272.2543
+c1-wave-90-0000,audio-latency-tts-0091,tts,success,,,,,,215040,24000,4480.0,162.116,1400.5568,0.31260872767857145,315.0948
+c1-wave-91-0000,audio-latency-tts-0092,tts,success,,,,,,161280,24000,3360.0,137.2283,1080.0725,0.3213947916666667,299.7767
+c1-wave-92-0000,audio-latency-tts-0093,tts,success,,,,,,126720,24000,2640.0,125.9163,889.8827,0.33703314393939393,287.87
+c1-wave-93-0000,audio-latency-tts-0094,tts,success,,,,,,49920,24000,1040.0,260.1444,461.5855,0.44372221153846153,313.915
+c1-wave-94-0000,audio-latency-tts-0095,tts,success,,,,,,126720,24000,2640.0,196.4384,913.4153,0.3454771590909091,306.0128
+c1-wave-95-0000,audio-latency-tts-0096,tts,success,,,,,,192000,24000,4000.0,129.1962,1264.3927,0.31606815,288.6065
+c1-wave-96-0000,audio-latency-tts-0097,tts,success,,,,,,88320,24000,1840.0,251.2086,693.6587,0.37693896739130434,315.2155
+c1-wave-97-0000,audio-latency-tts-0098,tts,success,,,,,,222720,24000,4640.0,326.7126,1433.0055,0.30882974137931035,481.0738
+c1-wave-98-0000,audio-latency-tts-0099,tts,success,,,,,,153600,24000,3200.0,208.3971,1048.1672,0.32753578125,315.5416
+c1-wave-99-0000,audio-latency-tts-0000,tts,success,,,,,,203520,24000,4240.0,385.2925,1561.8323,0.3683278537735849,548.4007
+c1-wave-100-0000,audio-latency-tts-0001,tts,success,,,,,,161280,24000,3360.0,169.0706,1065.2794,0.31701410714285716,274.1568
+c2-wave-1-0000,audio-latency-tts-0004,tts,success,,,,,,211200,24000,4400.0,168.5485,1340.5225,0.3046387727272727,273.5675
+c2-wave-1-0001,audio-latency-tts-0005,tts,success,,,,,,153600,24000,3200.0,198.9229,1034.8105,0.323322625,302.7529
+c2-wave-2-0000,audio-latency-tts-0006,tts,success,,,,,,88320,24000,1840.0,215.5404,672.8601,0.3656470652173913,268.9603
+c2-wave-2-0001,audio-latency-tts-0007,tts,success,,,,,,188160,24000,3920.0,167.0876,1261.51,0.32142974489795917,328.768
+c2-wave-3-0000,audio-latency-tts-0008,tts,success,,,,,,88320,24000,1840.0,236.863,704.6818,0.3829363586956522,299.1858
+c2-wave-3-0001,audio-latency-tts-0009,tts,success,,,,,,65280,24000,1360.0,272.6626,541.2325,0.39719779411764705,272.676
+c2-wave-4-0000,audio-latency-tts-0010,tts,success,,,,,,80640,24000,1680.0,206.4168,629.6014,0.37473047619047617,268.8099
+c2-wave-4-0001,audio-latency-tts-0011,tts,success,,,,,,138240,24000,2880.0,211.8818,964.7395,0.3349082291666667,320.2186
+c2-wave-5-0000,audio-latency-tts-0012,tts,success,,,,,,199680,24000,4160.0,112.1375,1284.9812,0.30859230769230767,274.7171
+c2-wave-5-0001,audio-latency-tts-0013,tts,success,,,,,,138240,24000,2880.0,179.4639,971.1251,0.3371664236111111,280.8293
+c2-wave-6-0000,audio-latency-tts-0014,tts,success,,,,,,230400,24000,4800.0,144.8063,1504.1873,0.31335754166666663,301.2547
+c2-wave-6-0001,audio-latency-tts-0015,tts,success,,,,,,88320,24000,1840.0,228.6615,694.6509,0.37701163043478264,289.429
+c2-wave-7-0000,audio-latency-tts-0016,tts,success,,,,,,153600,24000,3200.0,143.8683,1059.3059,0.3309943125,297.1989
+c2-wave-7-0001,audio-latency-tts-0017,tts,success,,,,,,192000,24000,4000.0,162.5614,1258.4102,0.3145707,315.4678
+c2-wave-8-0000,audio-latency-tts-0018,tts,success,,,,,,84480,24000,1760.0,375.2263,817.2962,0.46379511363636367,432.0986
+c2-wave-8-0001,audio-latency-tts-0019,tts,success,,,,,,103680,24000,2160.0,173.3141,748.9565,0.34670439814814813,275.1582
+c2-wave-9-0000,audio-latency-tts-0020,tts,success,,,,,,142080,24000,2960.0,166.3698,969.4313,0.32747844594594594,278.3591
+c2-wave-9-0001,audio-latency-tts-0021,tts,success,,,,,,176640,24000,3680.0,148.0132,1163.3982,0.316108125,308.133
+c2-wave-10-0000,audio-latency-tts-0022,tts,success,,,,,,49920,24000,1040.0,283.934,465.6511,0.44762625,336.042
+c2-wave-10-0001,audio-latency-tts-0023,tts,success,,,,,,138240,24000,2880.0,176.5169,961.4564,0.33381930555555556,291.3777
+c2-wave-11-0000,audio-latency-tts-0024,tts,success,,,,,,188160,24000,3920.0,123.6257,1233.814,0.31471737244897957,275.3147
+c2-wave-11-0001,audio-latency-tts-0025,tts,success,,,,,,96000,24000,2000.0,214.7577,719.4094,0.35964185,272.8939
+c2-wave-12-0000,audio-latency-tts-0026,tts,success,,,,,,122880,24000,2560.0,190.4601,867.8981,0.33900234375,296.7872
+c2-wave-12-0001,audio-latency-tts-0027,tts,success,,,,,,192000,24000,4000.0,116.6232,1250.5042,0.31258172500000003,268.299
+c2-wave-13-0000,audio-latency-tts-0028,tts,success,,,,,,61440,24000,1280.0,210.9604,529.3306,0.41340609375000004,267.3401
+c2-wave-13-0001,audio-latency-tts-0029,tts,success,,,,,,176640,24000,3680.0,138.6337,1168.8059,0.31757616847826087,303.018
+c2-wave-14-0000,audio-latency-tts-0030,tts,success,,,,,,61440,24000,1280.0,214.8072,531.3994,0.41509445312500004,271.7153
+c2-wave-14-0001,audio-latency-tts-0031,tts,success,,,,,,145920,24000,3040.0,176.2413,1003.2234,0.3299669736842105,280.0657
+c2-wave-15-0000,audio-latency-tts-0032,tts,success,,,,,,157440,24000,3280.0,137.9752,1078.0426,0.32863219512195124,292.508
+c2-wave-15-0001,audio-latency-tts-0033,tts,success,,,,,,134400,24000,2800.0,175.8278,928.7475,0.33165246428571427,282.3498
+c2-wave-16-0000,audio-latency-tts-0034,tts,success,,,,,,172800,24000,3600.0,112.2566,1162.4055,0.32282463888888885,265.2262
+c2-wave-16-0001,audio-latency-tts-0035,tts,success,,,,,,115200,24000,2400.0,217.3867,820.8173,0.341932,278.5004
+c2-wave-17-0000,audio-latency-tts-0036,tts,success,,,,,,149760,24000,3120.0,187.7449,1055.992,0.33843839743589743,292.1756
+c2-wave-17-0001,audio-latency-tts-0037,tts,success,,,,,,157440,24000,3280.0,207.4775,1049.4499,0.31991960365853656,311.8705
+c2-wave-18-0000,audio-latency-tts-0038,tts,success,,,,,,111360,24000,2320.0,190.3619,810.9128,0.3490789655172414,292.4118
+c2-wave-18-0001,audio-latency-tts-0039,tts,success,,,,,,69120,24000,1440.0,212.2885,573.8376,0.39841048611111113,268.6515
+c2-wave-19-0000,audio-latency-tts-0040,tts,success,,,,,,172800,24000,3600.0,306.2562,1249.4708,0.3470431388888889,416.9599
+c2-wave-19-0001,audio-latency-tts-0041,tts,success,,,,,,168960,24000,3520.0,191.3376,1110.1474,0.3153684090909091,301.7067
+c2-wave-20-0000,audio-latency-tts-0042,tts,success,,,,,,72960,24000,1520.0,236.9697,606.0483,0.3985969736842105,296.5211
+c2-wave-20-0001,audio-latency-tts-0043,tts,success,,,,,,161280,24000,3360.0,146.155,1109.885,0.3302992857142857,298.8654
+c2-wave-21-0000,audio-latency-tts-0044,tts,success,,,,,,149760,24000,3120.0,196.8826,1022.7304,0.3277777243589744,309.1304
+c2-wave-21-0001,audio-latency-tts-0045,tts,success,,,,,,76800,24000,1600.0,229.5312,621.6341,0.3883950625,295.6232
+c2-wave-22-0000,audio-latency-tts-0046,tts,success,,,,,,195840,24000,4080.0,118.4302,1275.3981,0.31258644607843133,275.6462
+c2-wave-22-0001,audio-latency-tts-0047,tts,success,,,,,,107520,24000,2240.0,256.7671,801.1755,0.35761540178571427,318.1121
+c2-wave-23-0000,audio-latency-tts-0048,tts,success,,,,,,153600,24000,3200.0,156.1329,1035.5882,0.32359109375,262.9019
+c2-wave-23-0001,audio-latency-tts-0049,tts,success,,,,,,80640,24000,1680.0,228.567,629.0488,0.37438934523809525,288.543
+c2-wave-24-0000,audio-latency-tts-0050,tts,success,,,,,,107520,24000,2240.0,430.1838,1028.5501,0.45913750000000003,496.0526
+c2-wave-24-0001,audio-latency-tts-0051,tts,success,,,,,,65280,24000,1360.0,219.4923,557.0063,0.4095008823529412,285.3894
+c2-wave-25-0000,audio-latency-tts-0052,tts,success,,,,,,76800,24000,1600.0,226.8465,618.9666,0.38672962499999997,282.195
+c2-wave-25-0001,audio-latency-tts-0053,tts,success,,,,,,138240,24000,2880.0,211.4752,946.6925,0.3286439583333333,312.254
+c2-wave-26-0000,audio-latency-tts-0054,tts,success,,,,,,65280,24000,1360.0,243.9776,542.9216,0.39874279411764707,302.884
+c2-wave-26-0001,audio-latency-tts-0055,tts,success,,,,,,195840,24000,4080.0,150.2987,1269.6229,0.31113688725490196,301.8804
+c2-wave-27-0000,audio-latency-tts-0056,tts,success,,,,,,84480,24000,1760.0,238.3218,668.9779,0.38002227272727274,298.1744
+c2-wave-27-0001,audio-latency-tts-0057,tts,success,,,,,,145920,24000,3040.0,186.2423,997.3397,0.3280363815789474,293.389
+c2-wave-28-0000,audio-latency-tts-0058,tts,success,,,,,,157440,24000,3280.0,157.9926,1061.6886,0.3236311890243902,272.4464
+c2-wave-28-0001,audio-latency-tts-0059,tts,success,,,,,,142080,24000,2960.0,142.8014,991.6356,0.33497408783783783,303.3641
+c2-wave-29-0000,audio-latency-tts-0060,tts,success,,,,,,157440,24000,3280.0,185.9569,1091.713,0.33282381097560976,301.019
+c2-wave-29-0001,audio-latency-tts-0061,tts,success,,,,,,184320,24000,3840.0,114.7891,1202.6684,0.31316338541666666,275.9932
+c2-wave-30-0000,audio-latency-tts-0062,tts,success,,,,,,99840,24000,2080.0,179.5013,736.7938,0.3541872115384615,283.6632
+c2-wave-30-0001,audio-latency-tts-0063,tts,success,,,,,,134400,24000,2800.0,174.2619,918.0062,0.32760867857142856,278.6741
+c2-wave-31-0000,audio-latency-tts-0064,tts,success,,,,,,99840,24000,2080.0,163.7741,740.9578,0.356139375,273.8517
+c2-wave-31-0001,audio-latency-tts-0065,tts,success,,,,,,115200,24000,2400.0,230.2629,855.6499,0.35648441666666664,340.018
+c2-wave-32-0000,audio-latency-tts-0066,tts,success,,,,,,103680,24000,2160.0,154.6097,759.0072,0.3513379166666667,263.7915
+c2-wave-32-0001,audio-latency-tts-0067,tts,success,,,,,,107520,24000,2240.0,219.4371,812.2999,0.36255428571428566,327.4411
+c2-wave-33-0000,audio-latency-tts-0068,tts,success,,,,,,134400,24000,2800.0,176.9921,950.8338,0.3395385714285714,290.3247
+c2-wave-33-0001,audio-latency-tts-0069,tts,success,,,,,,122880,24000,2560.0,169.5249,888.6935,0.347092734375,328.3251
+c2-wave-34-0000,audio-latency-tts-0070,tts,success,,,,,,168960,24000,3520.0,155.0321,1119.58,0.31724650568181817,307.3653
+c2-wave-34-0001,audio-latency-tts-0071,tts,success,,,,,,134400,24000,2800.0,205.0485,962.9845,0.34388903571428575,305.3357
+c2-wave-35-0000,audio-latency-tts-0072,tts,success,,,,,,130560,24000,2720.0,194.3742,935.1264,0.3437629779411765,303.3454
+c2-wave-35-0001,audio-latency-tts-0073,tts,success,,,,,,122880,24000,2560.0,211.194,898.6981,0.351005078125,320.0332
+c2-wave-36-0000,audio-latency-tts-0074,tts,success,,,,,,142080,24000,2960.0,161.4737,966.392,0.3264578716216216,313.3936
+c2-wave-36-0001,audio-latency-tts-0075,tts,success,,,,,,130560,24000,2720.0,222.0154,924.3562,0.33980051470588235,327.875
+c2-wave-37-0000,audio-latency-tts-0076,tts,success,,,,,,142080,24000,2960.0,132.9389,976.0306,0.32970597972972976,284.5479
+c2-wave-37-0001,audio-latency-tts-0077,tts,success,,,,,,126720,24000,2640.0,200.3965,947.7405,0.35892310606060607,305.0579
+c2-wave-38-0000,audio-latency-tts-0078,tts,success,,,,,,199680,24000,4160.0,169.4758,1294.8661,0.3112429086538462,323.6753
+c2-wave-38-0001,audio-latency-tts-0079,tts,success,,,,,,103680,24000,2160.0,206.0499,825.5822,0.3680939814814815,314.4609
+c2-wave-39-0000,audio-latency-tts-0080,tts,success,,,,,,130560,24000,2720.0,188.5938,922.7914,0.3392311029411765,294.3574
+c2-wave-39-0001,audio-latency-tts-0081,tts,success,,,,,,218880,24000,4560.0,142.606,1403.6533,0.3077912061403509,296.1101
+c2-wave-40-0000,audio-latency-tts-0082,tts,success,,,,,,96000,24000,2000.0,185.4862,698.9054,0.34872215,286.6226
+c2-wave-40-0001,audio-latency-tts-0083,tts,success,,,,,,99840,24000,2080.0,190.9516,762.4068,0.3664580769230769,291.9308
+c2-wave-41-0000,audio-latency-tts-0084,tts,success,,,,,,42240,24000,880.0,269.4302,417.8994,0.4746688636363636,269.4506
+c2-wave-41-0001,audio-latency-tts-0085,tts,success,,,,,,157440,24000,3280.0,194.3981,1056.877,0.32219634146341464,307.6157
+c2-wave-42-0000,audio-latency-tts-0086,tts,success,,,,,,80640,24000,1680.0,404.4291,789.66,0.47000053571428574,457.5125
+c2-wave-42-0001,audio-latency-tts-0087,tts,success,,,,,,99840,24000,2080.0,211.0142,734.0679,0.35287014423076923,261.7473
+c2-wave-43-0000,audio-latency-tts-0088,tts,success,,,,,,92160,24000,1920.0,234.0196,682.0873,0.355178125,286.3695
+c2-wave-43-0001,audio-latency-tts-0089,tts,success,,,,,,234240,24000,4880.0,117.8419,1492.5124,0.305821618852459,277.674
+c2-wave-44-0000,audio-latency-tts-0090,tts,success,,,,,,145920,24000,3040.0,132.8587,1015.1464,0.33390513157894736,292.6071
+c2-wave-44-0001,audio-latency-tts-0091,tts,success,,,,,,199680,24000,4160.0,135.4492,1292.1922,0.3105844230769231,294.9493
+c2-wave-45-0000,audio-latency-tts-0092,tts,success,,,,,,153600,24000,3200.0,118.1211,1034.8301,0.323363375,275.3886
+c2-wave-45-0001,audio-latency-tts-0093,tts,success,,,,,,122880,24000,2560.0,169.4896,886.773,0.346353203125,327.1199
+c2-wave-46-0000,audio-latency-tts-0094,tts,success,,,,,,46080,24000,960.0,223.8204,453.9087,0.47279125,286.7849
+c2-wave-46-0001,audio-latency-tts-0095,tts,success,,,,,,157440,24000,3280.0,208.956,1068.5904,0.3257353048780488,317.794
+c2-wave-47-0000,audio-latency-tts-0096,tts,success,,,,,,211200,24000,4400.0,97.3573,1344.1318,0.30545645454545456,258.3602
+c2-wave-47-0001,audio-latency-tts-0097,tts,success,,,,,,111360,24000,2320.0,207.4657,783.2739,0.3375621551724138,259.8001
+c2-wave-48-0000,audio-latency-tts-0098,tts,success,,,,,,218880,24000,4560.0,114.8429,1375.1096,0.3013641447368421,273.5115
+c2-wave-48-0001,audio-latency-tts-0099,tts,success,,,,,,165120,24000,3440.0,216.6731,1127.0728,0.3276166860465117,321.0191
+c2-wave-49-0000,audio-latency-tts-0000,tts,success,,,,,,207360,24000,4320.0,143.5553,1366.0226,0.31617395833333334,304.6286
+c2-wave-49-0001,audio-latency-tts-0001,tts,success,,,,,,138240,24000,2880.0,197.5747,1001.5156,0.3477121875,311.9334
+c2-wave-50-0000,audio-latency-tts-0002,tts,success,,,,,,184320,24000,3840.0,123.5277,1196.9283,0.311666875,278.5594
+c2-wave-50-0001,audio-latency-tts-0003,tts,success,,,,,,126720,24000,2640.0,155.3287,852.425,0.32284223484848484,263.2646
+c4-wave-1-0000,audio-latency-tts-0008,tts,success,,,,,,80640,24000,1680.0,243.8125,642.0054,0.38210517857142856,298.5885
+c4-wave-1-0001,audio-latency-tts-0009,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-1-0002,audio-latency-tts-0010,tts,success,,,,,,88320,24000,1840.0,238.3689,689.7479,0.3748009239130435,293.2795
+c4-wave-1-0003,audio-latency-tts-0011,tts,success,,,,,,145920,24000,3040.0,192.6179,983.4952,0.32348634868421056,295.0424
+c4-wave-2-0000,audio-latency-tts-0012,tts,success,,,,,,199680,24000,4160.0,162.5923,1291.2314,0.3103644230769231,327.3865
+c4-wave-2-0001,audio-latency-tts-0013,tts,success,,,,,,115200,24000,2400.0,252.7441,830.3981,0.3459537916666667,354.799
+c4-wave-2-0002,audio-latency-tts-0014,tts,success,,,,,,180480,24000,3760.0,189.213,1226.5967,0.32619800531914894,352.6051
+c4-wave-2-0003,audio-latency-tts-0015,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-3-0000,audio-latency-tts-0016,tts,success,,,,,,188160,24000,3920.0,156.3151,1294.3177,0.330165306122449,309.2547
+c4-wave-3-0001,audio-latency-tts-0017,tts,success,,,,,,230400,24000,4800.0,121.1832,1450.8619,0.30223774999999997,273.8852
+c4-wave-3-0002,audio-latency-tts-0018,tts,success,,,,,,84480,24000,1760.0,219.953,671.8041,0.38163431818181814,278.3496
+c4-wave-3-0003,audio-latency-tts-0019,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-4-0000,audio-latency-tts-0020,tts,success,,,,,,145920,24000,3040.0,162.1894,981.5214,0.3228283223684211,272.0472
+c4-wave-4-0001,audio-latency-tts-0021,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-4-0002,audio-latency-tts-0022,tts,success,,,,,,49920,24000,1040.0,239.5146,476.4404,0.45800076923076927,301.012
+c4-wave-4-0003,audio-latency-tts-0023,tts,success,,,,,,138240,24000,2880.0,176.1721,1049.725,0.36447062500000005,283.6006
+c4-wave-5-0000,audio-latency-tts-0024,tts,success,,,,,,203520,24000,4240.0,134.9689,1307.2164,0.3083000471698113,296.9053
+c4-wave-5-0001,audio-latency-tts-0025,tts,success,,,,,,96000,24000,2000.0,223.0407,711.7684,0.3549341,275.8287
+c4-wave-5-0002,audio-latency-tts-0026,tts,success,,,,,,142080,24000,2960.0,179.9922,1012.6404,0.3420666891891892,295.3193
+c4-wave-5-0003,audio-latency-tts-0027,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-6-0000,audio-latency-tts-0028,tts,success,,,,,,61440,24000,1280.0,211.782,532.2085,0.415706640625,276.1921
+c4-wave-6-0001,audio-latency-tts-0029,tts,success,,,,,,145920,24000,3040.0,135.4552,1003.6438,0.33008513157894737,291.124
+c4-wave-6-0002,audio-latency-tts-0030,tts,success,,,,,,61440,24000,1280.0,215.5918,537.3043,0.41968875,279.6269
+c4-wave-6-0003,audio-latency-tts-0031,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-7-0000,audio-latency-tts-0032,tts,success,,,,,,157440,24000,3280.0,124.2717,1043.2211,0.3180214329268293,274.8266
+c4-wave-7-0001,audio-latency-tts-0033,tts,success,,,,,,119040,24000,2480.0,167.3555,852.8775,0.34374645161290324,272.8432
+c4-wave-7-0002,audio-latency-tts-0034,tts,success,,,,,,176640,24000,3680.0,132.7168,1162.7553,0.31593853260869564,298.31
+c4-wave-7-0003,audio-latency-tts-0035,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-8-0000,audio-latency-tts-0036,tts,success,,,,,,145920,24000,3040.0,193.3235,982.3114,0.3230928947368421,306.4795
+c4-wave-8-0001,audio-latency-tts-0037,tts,success,,,,,,157440,24000,3280.0,192.0859,1060.4953,0.32326475609756095,305.4507
+c4-wave-8-0002,audio-latency-tts-0038,tts,success,,,,,,119040,24000,2480.0,173.6056,880.8234,0.35512201612903227,287.7542
+c4-wave-8-0003,audio-latency-tts-0039,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-9-0000,audio-latency-tts-0040,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-9-0001,audio-latency-tts-0041,tts,success,,,,,,172800,24000,3600.0,187.7896,1157.9918,0.32132488888888894,291.5511
+c4-wave-9-0002,audio-latency-tts-0042,tts,success,,,,,,65280,24000,1360.0,253.4419,562.6285,0.41364838235294116,311.1477
+c4-wave-9-0003,audio-latency-tts-0043,tts,success,,,,,,165120,24000,3440.0,144.9374,1134.0169,0.32962406976744185,309.3545
+c4-wave-10-0000,audio-latency-tts-0044,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-10-0001,audio-latency-tts-0045,tts,success,,,,,,88320,24000,1840.0,223.1999,678.2838,0.36861728260869564,283.2119
+c4-wave-10-0002,audio-latency-tts-0046,tts,success,,,,,,180480,24000,3760.0,133.8345,1176.8004,0.3129713829787234,287.1925
+c4-wave-10-0003,audio-latency-tts-0047,tts,success,,,,,,96000,24000,2000.0,222.1477,711.2286,0.3555305,281.1248
+c4-wave-11-0000,audio-latency-tts-0048,tts,success,,,,,,145920,24000,3040.0,177.8946,995.6182,0.32744766447368423,281.3729
+c4-wave-11-0001,audio-latency-tts-0049,tts,success,,,,,,96000,24000,2000.0,216.2786,709.8981,0.3548968,273.1298
+c4-wave-11-0002,audio-latency-tts-0050,tts,success,,,,,,111360,24000,2320.0,209.728,785.8688,0.3386569827586207,266.0312
+c4-wave-11-0003,audio-latency-tts-0051,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-12-0000,audio-latency-tts-0052,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-12-0001,audio-latency-tts-0053,tts,success,,,,,,122880,24000,2560.0,195.0862,879.2886,0.34340328124999997,298.3759
+c4-wave-12-0002,audio-latency-tts-0054,tts,success,,,,,,76800,24000,1600.0,260.7158,631.3409,0.394434125,318.1187
+c4-wave-12-0003,audio-latency-tts-0055,tts,success,,,,,,192000,24000,4000.0,120.4083,1252.0294,0.312972875,285.2269
+c4-wave-13-0000,audio-latency-tts-0056,tts,success,,,,,,80640,24000,1680.0,264.1898,639.7881,0.38075315476190474,320.6473
+c4-wave-13-0001,audio-latency-tts-0057,tts,success,,,,,,161280,24000,3360.0,201.637,1075.501,0.3200530654761905,302.6987
+c4-wave-13-0002,audio-latency-tts-0058,tts,success,,,,,,138240,24000,2880.0,195.6803,975.8358,0.3388071180555556,296.416
+c4-wave-13-0003,audio-latency-tts-0059,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-14-0000,audio-latency-tts-0060,tts,success,,,,,,149760,24000,3120.0,207.8183,1076.8428,0.3447716346153846,322.6329
+c4-wave-14-0001,audio-latency-tts-0061,tts,success,,,,,,168960,24000,3520.0,121.5819,1126.3934,0.3199754545454545,283.037
+c4-wave-14-0002,audio-latency-tts-0062,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-14-0003,audio-latency-tts-0063,tts,success,,,,,,165120,24000,3440.0,148.6853,1098.2632,0.31896284883720927,263.3504
+c4-wave-15-0000,audio-latency-tts-0064,tts,success,,,,,,111360,24000,2320.0,173.8604,800.7405,0.3451143103448276,275.5598
+c4-wave-15-0001,audio-latency-tts-0065,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-15-0002,audio-latency-tts-0066,tts,success,,,,,,111360,24000,2320.0,195.0318,821.155,0.353865474137931,296.5889
+c4-wave-15-0003,audio-latency-tts-0067,tts,success,,,,,,122880,24000,2560.0,199.6236,871.4556,0.340368203125,300.9747
+c4-wave-16-0000,audio-latency-tts-0068,tts,success,,,,,,122880,24000,2560.0,207.4723,876.8863,0.342494921875,310.6623
+c4-wave-16-0001,audio-latency-tts-0069,tts,success,,,,,,107520,24000,2240.0,112.6018,792.8499,0.35390183035714284,277.1388
+c4-wave-16-0002,audio-latency-tts-0070,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-16-0003,audio-latency-tts-0071,tts,success,,,,,,157440,24000,3280.0,166.5507,1049.7827,0.3200217682926829,270.7757
+c4-wave-17-0000,audio-latency-tts-0072,tts,success,,,,,,126720,24000,2640.0,184.5298,884.2349,0.3349245454545454,293.5472
+c4-wave-17-0001,audio-latency-tts-0073,tts,success,,,,,,111360,24000,2320.0,166.7558,813.9949,0.3508051724137931,275.707
+c4-wave-17-0002,audio-latency-tts-0074,tts,success,,,,,,138240,24000,2880.0,117.1005,978.7843,0.33979750000000003,269.5958
+c4-wave-17-0003,audio-latency-tts-0075,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-18-0000,audio-latency-tts-0076,tts,success,,,,,,172800,24000,3600.0,235.2662,1159.0911,0.3219358888888889,397.6222
+c4-wave-18-0001,audio-latency-tts-0077,tts,success,,,,,,111360,24000,2320.0,174.4543,813.9227,0.35079995689655175,289.2429
+c4-wave-18-0002,audio-latency-tts-0078,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-18-0003,audio-latency-tts-0079,tts,success,,,,,,126720,24000,2640.0,167.6859,896.2142,0.3393859090909091,282.1917
+c4-wave-19-0000,audio-latency-tts-0080,tts,success,,,,,,130560,24000,2720.0,165.4827,920.8953,0.33852338235294116,267.8471
+c4-wave-19-0001,audio-latency-tts-0081,tts,success,,,,,,199680,24000,4160.0,126.3574,1310.0547,0.3146087259615385,290.6033
+c4-wave-19-0002,audio-latency-tts-0082,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-19-0003,audio-latency-tts-0083,tts,success,,,,,,96000,24000,2000.0,176.724,741.9064,0.3704467,278.5489
+c4-wave-20-0000,audio-latency-tts-0084,tts,success,,,,,,57600,24000,1200.0,298.6499,517.2791,0.4310129166666667,298.6772
+c4-wave-20-0001,audio-latency-tts-0085,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-20-0002,audio-latency-tts-0086,tts,success,,,,,,72960,24000,1520.0,226.1504,598.7852,0.3938240131578947,283.0597
+c4-wave-20-0003,audio-latency-tts-0087,tts,success,,,,,,80640,24000,1680.0,248.1603,626.062,0.3725777380952381,303.828
+c4-wave-21-0000,audio-latency-tts-0088,tts,success,,,,,,111360,24000,2320.0,226.1842,802.6741,0.3459644827586207,291.8193
+c4-wave-21-0001,audio-latency-tts-0089,tts,success,,,,,,195840,24000,4080.0,111.209,1249.1721,0.3061462990196078,269.0827
+c4-wave-21-0002,audio-latency-tts-0090,tts,success,,,,,,176640,24000,3680.0,132.7429,1197.4204,0.3253355706521739,290.7519
+c4-wave-21-0003,audio-latency-tts-0091,tts,success,,,,,,165120,24000,3440.0,142.1754,1120.1833,0.3256171220930233,300.3726
+c4-wave-22-0000,audio-latency-tts-0092,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-22-0001,audio-latency-tts-0093,tts,success,,,,,,145920,24000,3040.0,134.8012,973.8729,0.32033526315789473,289.4181
+c4-wave-22-0002,audio-latency-tts-0094,tts,success,,,,,,65280,24000,1360.0,192.1803,550.2154,0.4044811764705882,287.6088
+c4-wave-22-0003,audio-latency-tts-0095,tts,success,,,,,,134400,24000,2800.0,219.7419,972.458,0.34729092857142857,326.0091
+c4-wave-23-0000,audio-latency-tts-0096,tts,success,,,,,,157440,24000,3280.0,151.5398,1052.4924,0.32083689024390244,305.2228
+c4-wave-23-0001,audio-latency-tts-0097,tts,success,,,,,,92160,24000,1920.0,207.9476,697.5263,0.36324791666666667,268.7925
+c4-wave-23-0002,audio-latency-tts-0098,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-23-0003,audio-latency-tts-0099,tts,success,,,,,,184320,24000,3840.0,193.1611,1207.7894,0.3142743229166667,299.0705
+c4-wave-24-0000,audio-latency-tts-0000,tts,success,,,,,,195840,24000,4080.0,221.2663,1291.1184,0.31642522058823525,373.2161
+c4-wave-24-0001,audio-latency-tts-0001,tts,success,,,,,,138240,24000,2880.0,238.237,948.9127,0.32943256944444443,339.3221
+c4-wave-24-0002,audio-latency-tts-0002,tts,success,,,,,,172800,24000,3600.0,152.318,1176.9222,0.32689322222222217,303.8551
+c4-wave-24-0003,audio-latency-tts-0003,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-25-0000,audio-latency-tts-0004,tts,success,,,,,,149760,24000,3120.0,173.5382,1044.8754,0.33487923076923076,286.767
+c4-wave-25-0001,audio-latency-tts-0005,tts,success,,,,,,149760,24000,3120.0,167.9718,1042.7467,0.3341934615384616,280.7504
+c4-wave-25-0002,audio-latency-tts-0006,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-25-0003,audio-latency-tts-0007,tts,success,,,,,,222720,24000,4640.0,123.349,1415.6502,0.3050832327586207,280.5457
+c4-wave-26-0000,audio-latency-tts-0008,tts,success,,,,,,96000,24000,2000.0,231.7457,701.4465,0.3506314,283.9142
+c4-wave-26-0001,audio-latency-tts-0009,tts,success,,,,,,57600,24000,1200.0,277.5981,502.1377,0.4182973333333333,277.6154
+c4-wave-26-0002,audio-latency-tts-0010,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-26-0003,audio-latency-tts-0011,tts,success,,,,,,145920,24000,3040.0,205.5191,1021.0464,0.3357125,317.0893
+c4-wave-27-0000,audio-latency-tts-0012,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-27-0001,audio-latency-tts-0013,tts,success,,,,,,153600,24000,3200.0,167.8832,1040.1993,0.32502053125,269.8042
+c4-wave-27-0002,audio-latency-tts-0014,tts,success,,,,,,215040,24000,4480.0,111.2706,1390.296,0.3102854017857143,274.1065
+c4-wave-27-0003,audio-latency-tts-0015,tts,success,,,,,,76800,24000,1600.0,220.8941,624.5435,0.3903080625,273.9278
+c4-wave-28-0000,audio-latency-tts-0016,tts,success,,,,,,207360,24000,4320.0,110.4,1339.5929,0.3100744907407407,271.3251
+c4-wave-28-0001,audio-latency-tts-0017,tts,success,,,,,,211200,24000,4400.0,122.9689,1358.847,0.30880511363636365,285.3506
+c4-wave-28-0002,audio-latency-tts-0018,tts,success,,,,,,76800,24000,1600.0,250.9736,609.5396,0.3808495,301.2183
+c4-wave-28-0003,audio-latency-tts-0019,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-29-0000,audio-latency-tts-0020,tts,success,,,,,,130560,24000,2720.0,196.8679,921.62,0.3384112867647059,309.4966
+c4-wave-29-0001,audio-latency-tts-0021,tts,success,,,,,,180480,24000,3760.0,123.6647,1161.565,0.3088943617021277,281.5443
+c4-wave-29-0002,audio-latency-tts-0022,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-29-0003,audio-latency-tts-0023,tts,success,,,,,,122880,24000,2560.0,178.4095,885.3502,0.34579398437500003,289.9227
+c4-wave-30-0000,audio-latency-tts-0024,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-30-0001,audio-latency-tts-0025,tts,success,,,,,,84480,24000,1760.0,208.1198,654.0585,0.37124897727272727,272.5438
+c4-wave-30-0002,audio-latency-tts-0026,tts,success,,,,,,172800,24000,3600.0,177.8402,1170.0006,0.32498516666666666,288.1317
+c4-wave-30-0003,audio-latency-tts-0027,tts,success,,,,,,172800,24000,3600.0,133.6481,1169.5745,0.32487261111111115,287.4011
+c4-wave-31-0000,audio-latency-tts-0028,tts,success,,,,,,65280,24000,1360.0,204.7697,538.4534,0.395850955882353,271.3322
+c4-wave-31-0001,audio-latency-tts-0029,tts,success,,,,,,145920,24000,3040.0,113.7269,1002.386,0.329690625,270.5615
+c4-wave-31-0002,audio-latency-tts-0030,tts,success,,,,,,46080,24000,960.0,216.4883,455.0402,0.4738952083333333,282.7615
+c4-wave-31-0003,audio-latency-tts-0031,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-32-0000,audio-latency-tts-0032,tts,success,,,,,,188160,24000,3920.0,128.876,1210.9345,0.308881556122449,293.4791
+c4-wave-32-0001,audio-latency-tts-0033,tts,success,,,,,,126720,24000,2640.0,162.1548,885.3,0.33531344696969695,265.7237
+c4-wave-32-0002,audio-latency-tts-0034,tts,success,,,,,,161280,24000,3360.0,137.8365,1061.4921,0.315291875,302.465
+c4-wave-32-0003,audio-latency-tts-0035,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-33-0000,audio-latency-tts-0036,tts,success,,,,,,134400,24000,2800.0,163.249,919.2331,0.32817160714285715,264.4953
+c4-wave-33-0001,audio-latency-tts-0037,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c4-wave-33-0002,audio-latency-tts-0038,tts,success,,,,,,115200,24000,2400.0,197.8949,833.9385,0.3473997916666667,298.8309
+c4-wave-33-0003,audio-latency-tts-0039,tts,success,,,,,,53760,24000,1120.0,205.2652,479.6274,0.427520625,258.1644
+c8-wave-1-0000,audio-latency-tts-0016,tts,success,,,,,,168960,24000,3520.0,184.5617,1135.4804,0.3223385227272727,337.6832
+c8-wave-1-0001,audio-latency-tts-0017,tts,success,,,,,,268800,24000,5600.0,128.7333,1686.593,0.30115494642857144,281.7288
+c8-wave-1-0002,audio-latency-tts-0018,tts,success,,,,,,76800,24000,1600.0,215.8091,628.7766,0.392928375,276.6359
+c8-wave-1-0003,audio-latency-tts-0019,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-1-0004,audio-latency-tts-0020,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-1-0005,audio-latency-tts-0021,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-1-0006,audio-latency-tts-0022,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-1-0007,audio-latency-tts-0023,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-2-0000,audio-latency-tts-0024,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-2-0001,audio-latency-tts-0025,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-2-0002,audio-latency-tts-0026,tts,success,,,,,,172800,24000,3600.0,181.1564,1129.7584,0.31378786111111107,293.5775
+c8-wave-2-0003,audio-latency-tts-0027,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-2-0004,audio-latency-tts-0028,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-2-0005,audio-latency-tts-0029,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-2-0006,audio-latency-tts-0030,tts,success,,,,,,69120,24000,1440.0,222.4971,569.4745,0.3953954166666667,274.9417
+c8-wave-2-0007,audio-latency-tts-0031,tts,success,,,,,,122880,24000,2560.0,162.8121,879.5718,0.343547421875,273.8038
+c8-wave-3-0000,audio-latency-tts-0032,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-3-0001,audio-latency-tts-0033,tts,success,,,,,,142080,24000,2960.0,197.2867,1002.2175,0.3385471621621622,304.0438
+c8-wave-3-0002,audio-latency-tts-0034,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-3-0003,audio-latency-tts-0035,tts,success,,,,,,84480,24000,1760.0,234.9605,754.2357,0.42843926136363636,295.4429
+c8-wave-3-0004,audio-latency-tts-0036,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-3-0005,audio-latency-tts-0037,tts,success,,,,,,161280,24000,3360.0,178.5791,1079.4686,0.32124205357142854,285.113
+c8-wave-3-0006,audio-latency-tts-0038,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-3-0007,audio-latency-tts-0039,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-4-0000,audio-latency-tts-0040,tts,success,,,,,,172800,24000,3600.0,174.6257,1124.3676,0.31229202777777776,287.4023
+c8-wave-4-0001,audio-latency-tts-0041,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-4-0002,audio-latency-tts-0042,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-4-0003,audio-latency-tts-0043,tts,success,,,,,,153600,24000,3200.0,154.2103,1047.1914,0.327220625,314.8243
+c8-wave-4-0004,audio-latency-tts-0044,tts,success,,,,,,126720,24000,2640.0,203.3653,899.0196,0.34012666666666663,316.0053
+c8-wave-4-0005,audio-latency-tts-0045,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-4-0006,audio-latency-tts-0046,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-4-0007,audio-latency-tts-0047,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-5-0000,audio-latency-tts-0048,tts,success,,,,,,134400,24000,2800.0,217.533,947.6687,0.33841517857142855,321.0415
+c8-wave-5-0001,audio-latency-tts-0049,tts,success,,,,,,96000,24000,2000.0,278.7476,806.1236,0.4030186,334.826
+c8-wave-5-0002,audio-latency-tts-0050,tts,success,,,,,,103680,24000,2160.0,236.6207,762.0428,0.35275555555555554,292.7642
+c8-wave-5-0003,audio-latency-tts-0051,tts,success,,,,,,72960,24000,1520.0,219.5077,588.2133,0.38691394736842105,275.7571
+c8-wave-5-0004,audio-latency-tts-0052,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-5-0005,audio-latency-tts-0053,tts,success,,,,,,134400,24000,2800.0,197.4791,930.6256,0.33232560714285714,297.9538
+c8-wave-5-0006,audio-latency-tts-0054,tts,success,,,,,,65280,24000,1360.0,262.4464,668.6163,0.49091970588235295,318.7168
+c8-wave-5-0007,audio-latency-tts-0055,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-6-0000,audio-latency-tts-0056,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-6-0001,audio-latency-tts-0057,tts,success,,,,,,142080,24000,2960.0,180.5448,959.6519,0.32417317567567566,289.1474
+c8-wave-6-0002,audio-latency-tts-0058,tts,success,,,,,,203520,24000,4240.0,184.7194,1310.4564,0.3090458254716981,294.052
+c8-wave-6-0003,audio-latency-tts-0059,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-6-0004,audio-latency-tts-0060,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-6-0005,audio-latency-tts-0061,tts,success,,,,,,192000,24000,4000.0,165.1805,1240.0294,0.309954325,320.5685
+c8-wave-6-0006,audio-latency-tts-0062,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-6-0007,audio-latency-tts-0063,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-7-0000,audio-latency-tts-0064,tts,success,,,,,,111360,24000,2320.0,196.0781,826.0314,0.3559960344827586,299.5749
+c8-wave-7-0001,audio-latency-tts-0065,tts,success,,,,,,107520,24000,2240.0,212.6188,799.9804,0.3571069196428571,315.936
+c8-wave-7-0002,audio-latency-tts-0066,tts,success,,,,,,122880,24000,2560.0,170.1756,860.8669,0.336255078125,273.9161
+c8-wave-7-0003,audio-latency-tts-0067,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-7-0004,audio-latency-tts-0068,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-7-0005,audio-latency-tts-0069,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-7-0006,audio-latency-tts-0070,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-7-0007,audio-latency-tts-0071,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-8-0000,audio-latency-tts-0072,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-8-0001,audio-latency-tts-0073,tts,success,,,,,,119040,24000,2480.0,175.1018,853.5676,0.34412875,286.9319
+c8-wave-8-0002,audio-latency-tts-0074,tts,success,,,,,,138240,24000,2880.0,129.8536,969.9347,0.3367264930555555,287.6004
+c8-wave-8-0003,audio-latency-tts-0075,tts,success,,,,,,111360,24000,2320.0,210.6816,816.7773,0.35200383620689657,320.5717
+c8-wave-8-0004,audio-latency-tts-0076,tts,success,,,,,,161280,24000,3360.0,127.8181,1071.6913,0.3188975,283.899
+c8-wave-8-0005,audio-latency-tts-0077,tts,success,,,,,,103680,24000,2160.0,207.0661,965.7768,0.4470382870370371,316.7234
+c8-wave-8-0006,audio-latency-tts-0078,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-8-0007,audio-latency-tts-0079,tts,success,,,,,,119040,24000,2480.0,192.4412,963.7689,0.3885374596774194,302.3241
+c8-wave-9-0000,audio-latency-tts-0080,tts,success,,,,,,122880,24000,2560.0,165.6471,861.0265,0.336324140625,268.4873
+c8-wave-9-0001,audio-latency-tts-0081,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-9-0002,audio-latency-tts-0082,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-9-0003,audio-latency-tts-0083,tts,success,,,,,,111360,24000,2320.0,168.4155,810.4239,0.3492846120689655,271.1438
+c8-wave-9-0004,audio-latency-tts-0084,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-9-0005,audio-latency-tts-0085,tts,success,,,,,,126720,24000,2640.0,170.3095,879.0126,0.3329435606060606,273.0158
+c8-wave-9-0006,audio-latency-tts-0086,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-9-0007,audio-latency-tts-0087,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-10-0000,audio-latency-tts-0088,tts,success,,,,,,80640,24000,1680.0,328.1773,645.7475,0.3842572619047619,381.0686
+c8-wave-10-0001,audio-latency-tts-0089,tts,success,,,,,,199680,24000,4160.0,107.406,1309.5212,0.31476543269230767,270.5303
+c8-wave-10-0002,audio-latency-tts-0090,tts,success,,,,,,172800,24000,3600.0,108.1898,1128.533,0.3134525833333333,271.618
+c8-wave-10-0003,audio-latency-tts-0091,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-10-0004,audio-latency-tts-0092,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-10-0005,audio-latency-tts-0093,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-10-0006,audio-latency-tts-0094,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-10-0007,audio-latency-tts-0095,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-11-0000,audio-latency-tts-0096,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-11-0001,audio-latency-tts-0097,tts,success,,,,,,80640,24000,1680.0,213.8365,615.4799,0.3662717261904762,278.6997
+c8-wave-11-0002,audio-latency-tts-0098,tts,success,,,,,,203520,24000,4240.0,149.6633,1304.5848,0.30765502358490565,307.3217
+c8-wave-11-0003,audio-latency-tts-0099,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-11-0004,audio-latency-tts-0000,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-11-0005,audio-latency-tts-0001,tts,success,,,,,,157440,24000,3280.0,179.0774,1056.7294,0.32186402439024386,290.9835
+c8-wave-11-0006,audio-latency-tts-0002,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-11-0007,audio-latency-tts-0003,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-12-0000,audio-latency-tts-0004,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-12-0001,audio-latency-tts-0005,tts,success,,,,,,165120,24000,3440.0,171.2057,1120.5578,0.325714011627907,274.125
+c8-wave-12-0002,audio-latency-tts-0006,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-12-0003,audio-latency-tts-0007,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-12-0004,audio-latency-tts-0008,tts,success,,,,,,142080,24000,2960.0,213.2021,961.1333,0.3246645608108108,269.1709
+c8-wave-12-0005,audio-latency-tts-0009,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-12-0006,audio-latency-tts-0010,tts,success,,,,,,88320,24000,1840.0,257.6456,699.1871,0.37992125000000004,313.4201
+c8-wave-12-0007,audio-latency-tts-0011,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-13-0000,audio-latency-tts-0012,tts,success,,,,,,192000,24000,4000.0,136.874,1285.7183,0.321415225,287.6846
+c8-wave-13-0001,audio-latency-tts-0013,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-13-0002,audio-latency-tts-0014,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-13-0003,audio-latency-tts-0015,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-13-0004,audio-latency-tts-0016,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-13-0005,audio-latency-tts-0017,tts,success,,,,,,192000,24000,4000.0,150.6666,1248.7989,0.312154425,301.3976
+c8-wave-13-0006,audio-latency-tts-0018,tts,success,,,,,,72960,24000,1520.0,224.7979,597.3877,0.3929800657894737,281.6945
+c8-wave-13-0007,audio-latency-tts-0019,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-14-0000,audio-latency-tts-0020,tts,success,,,,,,130560,24000,2720.0,183.2815,916.827,0.3370344117647059,289.7601
+c8-wave-14-0001,audio-latency-tts-0021,tts,success,,,,,,314880,24000,6560.0,142.3827,1944.1653,0.2963539786585366,295.1258
+c8-wave-14-0002,audio-latency-tts-0022,tts,success,,,,,,57600,24000,1200.0,242.1386,556.7516,0.4638033333333333,301.4115
+c8-wave-14-0003,audio-latency-tts-0023,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-14-0004,audio-latency-tts-0024,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-14-0005,audio-latency-tts-0025,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-14-0006,audio-latency-tts-0026,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-14-0007,audio-latency-tts-0027,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-15-0000,audio-latency-tts-0028,tts,success,,,,,,69120,24000,1440.0,242.7787,560.5608,0.38919374999999995,301.5959
+c8-wave-15-0001,audio-latency-tts-0029,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-15-0002,audio-latency-tts-0030,tts,success,,,,,,53760,24000,1120.0,207.3596,487.4136,0.43506651785714284,266.6991
+c8-wave-15-0003,audio-latency-tts-0031,tts,success,,,,,,134400,24000,2800.0,171.8122,928.33,0.3312650357142857,276.226
+c8-wave-15-0004,audio-latency-tts-0032,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-15-0005,audio-latency-tts-0033,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-15-0006,audio-latency-tts-0034,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-15-0007,audio-latency-tts-0035,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-16-0000,audio-latency-tts-0036,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-16-0001,audio-latency-tts-0037,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-16-0002,audio-latency-tts-0038,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-16-0003,audio-latency-tts-0039,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-16-0004,audio-latency-tts-0040,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-16-0005,audio-latency-tts-0041,tts,success,,,,,,172800,24000,3600.0,163.361,1163.956,0.3230922222222222,269.2187
+c8-wave-16-0006,audio-latency-tts-0042,tts,success,,,,,,76800,24000,1600.0,255.1851,629.1635,0.393120375,311.5403
+c8-wave-16-0007,audio-latency-tts-0043,tts,success,,,,,,142080,24000,2960.0,157.0573,952.1737,0.32165222972972973,307.8705
+c8-wave-17-0000,audio-latency-tts-0044,tts,success,,,,,,122880,24000,2560.0,183.4748,890.4697,0.34779394531249996,297.4309
+c8-wave-17-0001,audio-latency-tts-0045,tts,success,,,,,,99840,24000,2080.0,222.1823,741.4898,0.3564562019230769,287.6
+c8-wave-17-0002,audio-latency-tts-0046,tts,success,,,,,,192000,24000,4000.0,120.7505,1286.2394,0.321545075,278.261
+c8-wave-17-0003,audio-latency-tts-0047,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-17-0004,audio-latency-tts-0048,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-17-0005,audio-latency-tts-0049,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-17-0006,audio-latency-tts-0050,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-17-0007,audio-latency-tts-0051,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-18-0000,audio-latency-tts-0052,tts,success,,,,,,76800,24000,1600.0,275.9782,614.4255,0.383964625,332.4217
+c8-wave-18-0001,audio-latency-tts-0053,tts,success,,,,,,130560,24000,2720.0,240.685,939.2448,0.3452441544117647,341.7606
+c8-wave-18-0002,audio-latency-tts-0054,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-18-0003,audio-latency-tts-0055,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-18-0004,audio-latency-tts-0056,tts,success,,,,,,115200,24000,2400.0,246.7269,831.5483,0.34607925,302.5636
+c8-wave-18-0005,audio-latency-tts-0057,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-18-0006,audio-latency-tts-0058,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-18-0007,audio-latency-tts-0059,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-19-0000,audio-latency-tts-0060,tts,success,,,,,,119040,24000,2480.0,183.4564,886.2137,0.35729842741935486,293.213
+c8-wave-19-0001,audio-latency-tts-0061,tts,success,,,,,,192000,24000,4000.0,157.6321,1252.0911,0.31299235,313.2862
+c8-wave-19-0002,audio-latency-tts-0062,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-19-0003,audio-latency-tts-0063,tts,success,,,,,,149760,24000,3120.0,165.5154,1004.6212,0.3218725,275.3188
+c8-wave-19-0004,audio-latency-tts-0064,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-19-0005,audio-latency-tts-0065,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-19-0006,audio-latency-tts-0066,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-19-0007,audio-latency-tts-0067,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-20-0000,audio-latency-tts-0068,tts,success,,,,,,142080,24000,2960.0,205.1925,983.0117,0.33206858108108106,307.2182
+c8-wave-20-0001,audio-latency-tts-0069,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-20-0002,audio-latency-tts-0070,tts,success,,,,,,203520,24000,4240.0,120.4315,1305.2482,0.3077995283018868,284.108
+c8-wave-20-0003,audio-latency-tts-0071,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-20-0004,audio-latency-tts-0072,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-20-0005,audio-latency-tts-0073,tts,success,,,,,,115200,24000,2400.0,174.0928,845.9559,0.3521095,276.4007
+c8-wave-20-0006,audio-latency-tts-0074,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-20-0007,audio-latency-tts-0075,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-21-0000,audio-latency-tts-0076,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-21-0001,audio-latency-tts-0077,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-21-0002,audio-latency-tts-0078,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-21-0003,audio-latency-tts-0079,tts,success,,,,,,103680,24000,2160.0,169.2078,767.3872,0.35520532407407407,276.8098
+c8-wave-21-0004,audio-latency-tts-0080,tts,success,,,,,,130560,24000,2720.0,195.8029,919.4047,0.3374786397058824,303.8687
+c8-wave-21-0005,audio-latency-tts-0081,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-21-0006,audio-latency-tts-0082,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-21-0007,audio-latency-tts-0083,tts,success,,,,,,119040,24000,2480.0,189.7775,846.1963,0.3411496370967742,298.4255
+c8-wave-22-0000,audio-latency-tts-0084,tts,success,,,,,,53760,24000,1120.0,294.7152,475.7501,0.4246836607142857,294.748
+c8-wave-22-0001,audio-latency-tts-0085,tts,success,,,,,,145920,24000,3040.0,186.3699,1021.917,0.336119375,290.1839
+c8-wave-22-0002,audio-latency-tts-0086,tts,success,,,,,,84480,24000,1760.0,245.2556,665.4228,0.3780372727272727,304.3441
+c8-wave-22-0003,audio-latency-tts-0087,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-22-0004,audio-latency-tts-0088,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-22-0005,audio-latency-tts-0089,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-22-0006,audio-latency-tts-0090,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-22-0007,audio-latency-tts-0091,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-23-0000,audio-latency-tts-0092,tts,success,,,,,,172800,24000,3600.0,202.857,1331.9097,0.3699403611111111,364.475
+c8-wave-23-0001,audio-latency-tts-0093,tts,success,,,,,,130560,24000,2720.0,137.4946,948.2139,0.34851084558823525,299.252
+c8-wave-23-0002,audio-latency-tts-0094,tts,success,,,,,,49920,24000,1040.0,293.3091,494.8209,0.47563625,344.6003
+c8-wave-23-0003,audio-latency-tts-0095,tts,success,,,,,,130560,24000,2720.0,246.8825,1119.7768,0.41070367647058825,362.4843
+c8-wave-23-0004,audio-latency-tts-0096,tts,success,,,,,,172800,24000,3600.0,146.0612,1162.2882,0.3228298611111111,307.7878
+c8-wave-23-0005,audio-latency-tts-0097,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-23-0006,audio-latency-tts-0098,tts,success,,,,,,199680,24000,4160.0,166.1012,1320.8808,0.31750040865384616,328.6136
+c8-wave-23-0007,audio-latency-tts-0099,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-24-0000,audio-latency-tts-0000,tts,success,,,,,,180480,24000,3760.0,133.994,1185.0484,0.3146384042553192,292.5496
+c8-wave-24-0001,audio-latency-tts-0001,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-24-0002,audio-latency-tts-0002,tts,success,,,,,,168960,24000,3520.0,133.477,1122.588,0.3188784659090909,292.2208
+c8-wave-24-0003,audio-latency-tts-0003,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-24-0004,audio-latency-tts-0004,tts,success,,,,,,180480,24000,3760.0,178.3057,1186.4057,0.3155124734042553,290.5844
+c8-wave-24-0005,audio-latency-tts-0005,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-24-0006,audio-latency-tts-0006,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-24-0007,audio-latency-tts-0007,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-25-0000,audio-latency-tts-0008,tts,success,,,,,,88320,24000,1840.0,222.1746,749.3185,0.4071434239130435,286.9658
+c8-wave-25-0001,audio-latency-tts-0009,tts,success,,,,,,57600,24000,1200.0,259.8107,497.2409,0.41428358333333337,259.8369
+c8-wave-25-0002,audio-latency-tts-0010,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-25-0003,audio-latency-tts-0011,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-25-0004,audio-latency-tts-0012,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-25-0005,audio-latency-tts-0013,tts,success,,,,,,176640,24000,3680.0,174.0305,1164.7003,0.31647315217391303,284.4085
+c8-wave-25-0006,audio-latency-tts-0014,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c8-wave-25-0007,audio-latency-tts-0015,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-1-0000,audio-latency-tts-0032,tts,success,,,,,,207360,24000,4320.0,124.6996,1348.6121,0.31215618055555555,289.4664
+c16-wave-1-0001,audio-latency-tts-0033,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-1-0002,audio-latency-tts-0034,tts,success,,,,,,176640,24000,3680.0,130.347,1167.3334,0.3171755163043478,295.0982
+c16-wave-1-0003,audio-latency-tts-0035,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-1-0004,audio-latency-tts-0036,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-1-0005,audio-latency-tts-0037,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-1-0006,audio-latency-tts-0038,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-1-0007,audio-latency-tts-0039,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-1-0008,audio-latency-tts-0040,tts,success,,,,,,115200,24000,2400.0,209.7803,828.8179,0.34530125,311.5574
+c16-wave-1-0009,audio-latency-tts-0041,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-1-0010,audio-latency-tts-0042,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-1-0011,audio-latency-tts-0043,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-1-0012,audio-latency-tts-0044,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-1-0013,audio-latency-tts-0045,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-1-0014,audio-latency-tts-0046,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-1-0015,audio-latency-tts-0047,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-2-0000,audio-latency-tts-0048,tts,success,,,,,,126720,24000,2640.0,178.6709,861.6007,0.32634522727272725,285.2885
+c16-wave-2-0001,audio-latency-tts-0049,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-2-0002,audio-latency-tts-0050,tts,success,,,,,,111360,24000,2320.0,252.0448,811.2188,0.34960620689655175,311.7205
+c16-wave-2-0003,audio-latency-tts-0051,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-2-0004,audio-latency-tts-0052,tts,success,,,,,,80640,24000,1680.0,213.3726,633.6056,0.3770747619047619,273.0405
+c16-wave-2-0005,audio-latency-tts-0053,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-2-0006,audio-latency-tts-0054,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-2-0007,audio-latency-tts-0055,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-2-0008,audio-latency-tts-0056,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-2-0009,audio-latency-tts-0057,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-2-0010,audio-latency-tts-0058,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-2-0011,audio-latency-tts-0059,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-2-0012,audio-latency-tts-0060,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-2-0013,audio-latency-tts-0061,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-2-0014,audio-latency-tts-0062,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-2-0015,audio-latency-tts-0063,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-3-0000,audio-latency-tts-0064,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-3-0001,audio-latency-tts-0065,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-3-0002,audio-latency-tts-0066,tts,success,,,,,,119040,24000,2480.0,188.1204,871.1697,0.3512363306451613,293.8211
+c16-wave-3-0003,audio-latency-tts-0067,tts,success,,,,,,122880,24000,2560.0,171.4096,875.7574,0.3420456640625,277.1546
+c16-wave-3-0004,audio-latency-tts-0068,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-3-0005,audio-latency-tts-0069,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-3-0006,audio-latency-tts-0070,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-3-0007,audio-latency-tts-0071,tts,success,,,,,,134400,24000,2800.0,192.3832,942.4511,0.3365440714285714,298.1494
+c16-wave-3-0008,audio-latency-tts-0072,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-3-0009,audio-latency-tts-0073,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-3-0010,audio-latency-tts-0074,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-3-0011,audio-latency-tts-0075,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-3-0012,audio-latency-tts-0076,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-3-0013,audio-latency-tts-0077,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-3-0014,audio-latency-tts-0078,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-3-0015,audio-latency-tts-0079,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-4-0000,audio-latency-tts-0080,tts,success,,,,,,119040,24000,2480.0,183.9307,857.3542,0.3456348387096774,296.6571
+c16-wave-4-0001,audio-latency-tts-0081,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-4-0002,audio-latency-tts-0082,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-4-0003,audio-latency-tts-0083,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-4-0004,audio-latency-tts-0084,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-4-0005,audio-latency-tts-0085,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-4-0006,audio-latency-tts-0086,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-4-0007,audio-latency-tts-0087,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-4-0008,audio-latency-tts-0088,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-4-0009,audio-latency-tts-0089,tts,success,,,,,,199680,24000,4160.0,150.3225,1306.7118,0.3140713701923077,309.3139
+c16-wave-4-0010,audio-latency-tts-0090,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-4-0011,audio-latency-tts-0091,tts,success,,,,,,161280,24000,3360.0,120.3971,1091.6974,0.3248584226190476,279.4663
+c16-wave-4-0012,audio-latency-tts-0092,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-4-0013,audio-latency-tts-0093,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-4-0014,audio-latency-tts-0094,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-4-0015,audio-latency-tts-0095,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-5-0000,audio-latency-tts-0096,tts,success,,,,,,153600,24000,3200.0,130.5908,1049.5386,0.32792665625,287.7976
+c16-wave-5-0001,audio-latency-tts-0097,tts,success,,,,,,76800,24000,1600.0,226.6764,608.0356,0.3799741875,290.6543
+c16-wave-5-0002,audio-latency-tts-0098,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-5-0003,audio-latency-tts-0099,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-5-0004,audio-latency-tts-0000,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-5-0005,audio-latency-tts-0001,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-5-0006,audio-latency-tts-0002,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-5-0007,audio-latency-tts-0003,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-5-0008,audio-latency-tts-0004,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-5-0009,audio-latency-tts-0005,tts,success,,,,,,142080,24000,2960.0,186.5628,975.0867,0.3291135472972973,296.2159
+c16-wave-5-0010,audio-latency-tts-0006,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-5-0011,audio-latency-tts-0007,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-5-0012,audio-latency-tts-0008,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-5-0013,audio-latency-tts-0009,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-5-0014,audio-latency-tts-0010,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-5-0015,audio-latency-tts-0011,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-6-0000,audio-latency-tts-0012,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-6-0001,audio-latency-tts-0013,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-6-0002,audio-latency-tts-0014,tts,success,,,,,,195840,24000,4080.0,115.9298,1286.032,0.3151801225490196,279.6078
+c16-wave-6-0003,audio-latency-tts-0015,tts,success,,,,,,69120,24000,1440.0,226.7503,578.4205,0.40158555555555553,280.5992
+c16-wave-6-0004,audio-latency-tts-0016,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-6-0005,audio-latency-tts-0017,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-6-0006,audio-latency-tts-0018,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-6-0007,audio-latency-tts-0019,tts,success,,,,,,99840,24000,2080.0,178.5483,745.1295,0.35817596153846154,278.7479
+c16-wave-6-0008,audio-latency-tts-0020,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-6-0009,audio-latency-tts-0021,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-6-0010,audio-latency-tts-0022,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-6-0011,audio-latency-tts-0023,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-6-0012,audio-latency-tts-0024,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-6-0013,audio-latency-tts-0025,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-6-0014,audio-latency-tts-0026,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-6-0015,audio-latency-tts-0027,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-7-0000,audio-latency-tts-0028,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-7-0001,audio-latency-tts-0029,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-7-0002,audio-latency-tts-0030,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-7-0003,audio-latency-tts-0031,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-7-0004,audio-latency-tts-0032,tts,success,,,,,,207360,24000,4320.0,202.6429,1348.3441,0.311923912037037,357.1039
+c16-wave-7-0005,audio-latency-tts-0033,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-7-0006,audio-latency-tts-0034,tts,success,,,,,,161280,24000,3360.0,133.8223,1073.4517,0.3194414285714286,288.3957
+c16-wave-7-0007,audio-latency-tts-0035,tts,success,,,,,,92160,24000,1920.0,295.483,698.5958,0.36377395833333337,355.8529
+c16-wave-7-0008,audio-latency-tts-0036,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-7-0009,audio-latency-tts-0037,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-7-0010,audio-latency-tts-0038,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-7-0011,audio-latency-tts-0039,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-7-0012,audio-latency-tts-0040,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-7-0013,audio-latency-tts-0041,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-7-0014,audio-latency-tts-0042,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-7-0015,audio-latency-tts-0043,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-8-0000,audio-latency-tts-0044,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-8-0001,audio-latency-tts-0045,tts,success,,,,,,80640,24000,1680.0,221.8529,624.4738,0.3711922619047619,285.4731
+c16-wave-8-0002,audio-latency-tts-0046,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-8-0003,audio-latency-tts-0047,tts,success,,,,,,99840,24000,2080.0,254.0109,745.9432,0.3578408173076923,317.6418
+c16-wave-8-0004,audio-latency-tts-0048,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-8-0005,audio-latency-tts-0049,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-8-0006,audio-latency-tts-0050,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-8-0007,audio-latency-tts-0051,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-8-0008,audio-latency-tts-0052,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-8-0009,audio-latency-tts-0053,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-8-0010,audio-latency-tts-0054,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-8-0011,audio-latency-tts-0055,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-8-0012,audio-latency-tts-0056,tts,success,,,,,,92160,24000,1920.0,233.446,685.6568,0.35702015625,297.0782
+c16-wave-8-0013,audio-latency-tts-0057,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-8-0014,audio-latency-tts-0058,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-8-0015,audio-latency-tts-0059,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-9-0000,audio-latency-tts-0060,tts,success,,,,,,134400,24000,2800.0,180.4865,927.8217,0.3313460714285714,288.1345
+c16-wave-9-0001,audio-latency-tts-0061,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-9-0002,audio-latency-tts-0062,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-9-0003,audio-latency-tts-0063,tts,success,,,,,,138240,24000,2880.0,202.6329,994.5118,0.3452965972222222,310.1911
+c16-wave-9-0004,audio-latency-tts-0064,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-9-0005,audio-latency-tts-0065,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-9-0006,audio-latency-tts-0066,tts,success,,,,,,134400,24000,2800.0,186.5776,932.03,0.3328507142857143,294.0323
+c16-wave-9-0007,audio-latency-tts-0067,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-9-0008,audio-latency-tts-0068,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-9-0009,audio-latency-tts-0069,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-9-0010,audio-latency-tts-0070,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-9-0011,audio-latency-tts-0071,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-9-0012,audio-latency-tts-0072,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-9-0013,audio-latency-tts-0073,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-9-0014,audio-latency-tts-0074,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-9-0015,audio-latency-tts-0075,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-10-0000,audio-latency-tts-0076,tts,success,,,,,,161280,24000,3360.0,121.7139,1069.4978,0.31827898809523814,277.3712
+c16-wave-10-0001,audio-latency-tts-0077,tts,success,,,,,,115200,24000,2400.0,194.5364,864.1771,0.3596785416666667,303.9948
+c16-wave-10-0002,audio-latency-tts-0078,tts,success,,,,,,184320,24000,3840.0,134.4818,1216.6439,0.31681963541666663,289.6194
+c16-wave-10-0003,audio-latency-tts-0079,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-10-0004,audio-latency-tts-0080,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-10-0005,audio-latency-tts-0081,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-10-0006,audio-latency-tts-0082,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-10-0007,audio-latency-tts-0083,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-10-0008,audio-latency-tts-0084,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-10-0009,audio-latency-tts-0085,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-10-0010,audio-latency-tts-0086,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-10-0011,audio-latency-tts-0087,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-10-0012,audio-latency-tts-0088,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-10-0013,audio-latency-tts-0089,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-10-0014,audio-latency-tts-0090,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-10-0015,audio-latency-tts-0091,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-11-0000,audio-latency-tts-0092,tts,success,,,,,,157440,24000,3280.0,141.5208,1142.8199,0.3483825,303.6304
+c16-wave-11-0001,audio-latency-tts-0093,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-11-0002,audio-latency-tts-0094,tts,success,,,,,,49920,24000,1040.0,225.1977,458.176,0.440465,279.3934
+c16-wave-11-0003,audio-latency-tts-0095,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-11-0004,audio-latency-tts-0096,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-11-0005,audio-latency-tts-0097,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-11-0006,audio-latency-tts-0098,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-11-0007,audio-latency-tts-0099,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-11-0008,audio-latency-tts-0000,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-11-0009,audio-latency-tts-0001,tts,success,,,,,,145920,24000,3040.0,182.4255,994.4069,0.32706559210526315,295.9853
+c16-wave-11-0010,audio-latency-tts-0002,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-11-0011,audio-latency-tts-0003,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-11-0012,audio-latency-tts-0004,tts,success,,,,,,180480,24000,3760.0,300.8676,1303.6616,0.3466880319148936,413.8191
+c16-wave-11-0013,audio-latency-tts-0005,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-11-0014,audio-latency-tts-0006,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-11-0015,audio-latency-tts-0007,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-12-0000,audio-latency-tts-0008,tts,success,,,,,,92160,24000,1920.0,227.7393,700.3165,0.36470708333333335,288.5891
+c16-wave-12-0001,audio-latency-tts-0009,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-12-0002,audio-latency-tts-0010,tts,success,,,,,,99840,24000,2080.0,256.0006,740.8397,0.35611158653846153,316.5632
+c16-wave-12-0003,audio-latency-tts-0011,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-12-0004,audio-latency-tts-0012,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-12-0005,audio-latency-tts-0013,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-12-0006,audio-latency-tts-0014,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-12-0007,audio-latency-tts-0015,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-12-0008,audio-latency-tts-0016,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-12-0009,audio-latency-tts-0017,tts,success,,,,,,180480,24000,3760.0,134.8184,1197.0155,0.31826287234042555,288.3308
+c16-wave-12-0010,audio-latency-tts-0018,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-12-0011,audio-latency-tts-0019,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-12-0012,audio-latency-tts-0020,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-12-0013,audio-latency-tts-0021,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-12-0014,audio-latency-tts-0022,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-12-0015,audio-latency-tts-0023,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-13-0000,audio-latency-tts-0024,tts,success,,,,,,203520,24000,4240.0,136.0975,1315.9537,0.3103413679245283,286.9521
+c16-wave-13-0001,audio-latency-tts-0025,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-13-0002,audio-latency-tts-0026,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-13-0003,audio-latency-tts-0027,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-13-0004,audio-latency-tts-0028,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-13-0005,audio-latency-tts-0029,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-13-0006,audio-latency-tts-0030,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-13-0007,audio-latency-tts-0031,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-13-0008,audio-latency-tts-0032,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-13-0009,audio-latency-tts-0033,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-13-0010,audio-latency-tts-0034,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-13-0011,audio-latency-tts-0035,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-13-0012,audio-latency-tts-0036,tts,success,,,,,,130560,24000,2720.0,186.7727,901.2383,0.3313184191176471,289.8954
+c16-wave-13-0013,audio-latency-tts-0037,tts,success,,,,,,142080,24000,2960.0,173.5111,948.5759,0.320436722972973,276.6779
+c16-wave-13-0014,audio-latency-tts-0038,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,
+c16-wave-13-0015,audio-latency-tts-0039,tts,failed,internal,ConnectionClosedError,"received 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.; then sent 1007 (invalid frame payload data) Requests rate limit exceeded, please try again later.",,,0,0,,,,,

@@ -1,0 +1,32 @@
+{
+  "status": "completed_with_observations",
+  "phase": "scheduled",
+  "slot": "1200",
+  "tasks": [
+    "asr",
+    "tts",
+    "omni"
+  ],
+  "deployment_fingerprint": "09b1fc8f29cbd59445eccd5d2b2352049a2bbde5cdce3986bc208e0444186853",
+  "expected_load_label": "unknown",
+  "load_evidence": "none",
+  "started_at": "2026-08-06T04:00:00.013153+00:00",
+  "observations": [
+    "asr: c1: client invalid: frame drift P95 15.420 ms > 15.000 ms",
+    "asr: c2: client invalid: frame drift P95 15.159 ms > 15.000 ms",
+    "asr: c8: client invalid: c8-wave-6 start skew 32.638 ms > 15.000 ms",
+    "asr: c16: client invalid: c16-wave-1 start skew 15.536 ms > 15.000 ms; c16-wave-2 start skew 30.242 ms > 15.000 ms; c16-wave-3 start skew 24.706 ms > 15.000 ms; c16-wave-4 start skew 27.006 ms > 15.000 ms; c16-wave-5 start skew 30.768 ms > 15.000 ms; c16-wave-6 start skew 28.025 ms > 15.000 ms; c16-wave-7 start skew 19.644 ms > 15.000 ms",
+    "tts: c4: attempts=132, successes=100, failures=32, timeouts=0, target_successes=100",
+    "tts: c8: attempts=200, successes=84, failures=116, timeouts=0, target_successes=104",
+    "tts: c16: attempts=208, successes=40, failures=168, timeouts=0, target_successes=112",
+    "omni: c1: client invalid: frame drift P95 15.377 ms > 15.000 ms",
+    "omni: c2: client invalid: frame drift P95 15.182 ms > 15.000 ms",
+    "omni: c4: client invalid: c4-wave-21 start skew 25.287 ms > 15.000 ms",
+    "omni: c8: attempts=104, successes=100, failures=4, timeouts=4, target_successes=104",
+    "omni: c8: client invalid: c8-wave-3 start skew 16.983 ms > 15.000 ms; c8-wave-4 start skew 15.121 ms > 15.000 ms",
+    "omni: c16: attempts=128, successes=108, failures=20, timeouts=20, target_successes=112",
+    "omni: c16: client invalid: c16-wave-1 start skew 24.298 ms > 15.000 ms; c16-wave-2 start skew 20.536 ms > 15.000 ms; c16-wave-3 start skew 15.164 ms > 15.000 ms; c16-wave-7 start skew 27.596 ms > 15.000 ms"
+  ],
+  "finished_at": "2026-08-06T04:49:26.668332+00:00",
+  "accepted_with_observations": true
+}

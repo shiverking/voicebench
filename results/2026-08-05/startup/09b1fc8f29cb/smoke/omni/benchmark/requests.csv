@@ -1,0 +1,4 @@
+﻿request_id,sample_id,task,status,error_stage,error_code,error_message,output_text,output_state,output_pcm_bytes,output_sample_rate,post_input_ttft_ms,request_ttft_ms,state_latency_ms,ttft_ms
+c1-wave-1-0000,audio-latency-omni-0000,omni,success,,,,,已说完,0,0,335.066,5215.066,342.9904,5215.066
+c1-wave-2-0000,audio-latency-omni-0001,omni,success,,,,,拒识,0,0,285.1814,1485.1814,304.1155,1485.1814
+c1-wave-3-0000,audio-latency-omni-0002,omni,success,,,,,已说完,0,0,1362.9542,4482.9542,1365.1574,4482.9542

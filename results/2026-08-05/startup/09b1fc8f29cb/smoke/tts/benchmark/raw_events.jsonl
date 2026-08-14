@@ -1,0 +1,5 @@
+{"request_id": "c1-wave-1-0000", "name": "input_first_text_chunk_sent", "timestamp_ns": 1046385432383800, "payload": {}}
+{"request_id": "c1-wave-1-0000", "name": "input_text_done", "timestamp_ns": 1046385584793100, "payload": {}}
+{"request_id": "c1-wave-1-0000", "name": "output_first_playable_pcm", "timestamp_ns": 1046385742093600, "payload": {}}
+{"request_id": "c1-wave-1-0000", "name": "output_audio_done", "timestamp_ns": 1046386575640900, "payload": {}}
+{"request_id": "c1-wave-1-0000", "name": "request_done", "timestamp_ns": 1046386575698200, "payload": {}}

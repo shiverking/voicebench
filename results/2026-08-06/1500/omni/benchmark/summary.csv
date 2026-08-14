@@ -1,0 +1,5 @@
+﻿task,backend,concurrency,metric,count,mean,p95,success_count,failure_count,error_rate,timeout_rate,cer,omni_accuracy,throughput_rps,client_valid,invalid_reasons
+omni,bailian,1,post_input_ttft_ms,57,350.43805263157896,477.4221799999997,57,143,0.715,0.0,,,0.09890504902803618,False,frame drift P95 15.036 ms > 15.000 ms
+omni,bailian,1,request_ttft_ms,57,3492.8941929824564,5571.514759999999,57,143,0.715,0.0,,,0.09890504902803618,False,frame drift P95 15.036 ms > 15.000 ms
+omni,bailian,1,state_latency_ms,57,353.7314385964912,477.4505999999996,57,143,0.715,0.0,,,0.09890504902803618,False,frame drift P95 15.036 ms > 15.000 ms
+omni,bailian,1,ttft_ms,57,3492.8941929824564,5571.514759999999,57,143,0.715,0.0,,,0.09890504902803618,False,frame drift P95 15.036 ms > 15.000 ms

@@ -1,0 +1,402 @@
+[
+    {
+        "text": "上课总是坐不住，很容易走神，怎么办呀。",
+        "path": "audio/66_backchannel_q1.wav"
+    },
+    {
+        "text": "嗯。",
+        "path": "audio/66_backchannel_q2.wav"
+    },
+    {
+        "text": "我和好朋友吵架了，特别难过。",
+        "path": "audio/316_complete_q1.wav"
+    },
+    {
+        "text": "唉。",
+        "path": "audio/316_complete_q2.wav"
+    },
+    {
+        "text": "好好吃饭才能长高长壮。",
+        "path": "audio/658_interrupt_q1.wav"
+    },
+    {
+        "text": "确实，挑食就没力气玩。",
+        "path": "audio/658_interrupt_q2.wav"
+    },
+    {
+        "text": "我想跟大家一起做游戏，可是没人叫我。。",
+        "path": "audio/797_pause_q1.wav"
+    },
+    {
+        "text": "我站在旁边... 他们都不理我... 我不敢过去。。",
+        "path": "audio/797_pause_q2.wav"
+    },
+    {
+        "text": "我这次数学考了满分，太开心啦。",
+        "path": "audio/398_complete_q1.wav"
+    },
+    {
+        "text": "老师表扬了我的试卷。",
+        "path": "audio/398_complete_q2.wav"
+    },
+    {
+        "text": "我不想和那个同学玩，他总抢我的东西。",
+        "path": "audio/618_incomplete_q1.wav"
+    },
+    {
+        "text": "我怕他生气，所以。",
+        "path": "audio/618_incomplete_q2.wav"
+    },
+    {
+        "text": "为什么冬天会结冰呀。",
+        "path": "audio/442_complete_q1.wav"
+    },
+    {
+        "text": "呀。",
+        "path": "audio/442_complete_q2.wav"
+    },
+    {
+        "text": "姐姐说我藏了她的发夹，我没碰。。",
+        "path": "audio/795_pause_q1.wav"
+    },
+    {
+        "text": "沙发缝...... 是她自己掉进去的。。",
+        "path": "audio/795_pause_q2.wav"
+    },
+    {
+        "text": "你晚上一般几点睡觉呀？。",
+        "path": "audio/750_pause_q1.wav"
+    },
+    {
+        "text": "我刷完牙... 听完故事... 就乖乖睡觉。",
+        "path": "audio/750_pause_q2.wav"
+    },
+    {
+        "text": "我不想上补习班。",
+        "path": "audio/789_pause_q1.wav"
+    },
+    {
+        "text": "上课…… 不对，是补习课，我都听不懂。",
+        "path": "audio/789_pause_q2.wav"
+    },
+    {
+        "text": "专心看书就能学到很多新知识。",
+        "path": "audio/706_interrupt_q1.wav"
+    },
+    {
+        "text": "真的是这样吗。",
+        "path": "audio/706_interrupt_q2.wav"
+    },
+    {
+        "text": "作业好多呀，我写得头都疼了。",
+        "path": "audio/634_interrupt_q1.wav"
+    },
+    {
+        "text": "停，我不想写了。",
+        "path": "audio/634_interrupt_q2.wav"
+    },
+    {
+        "text": "周末在家没事做，真的好无聊。",
+        "path": "audio/440_complete_q1.wav"
+    },
+    {
+        "text": "好闷。",
+        "path": "audio/440_complete_q2.wav"
+    },
+    {
+        "text": "我作业忘写了，被老师说了一顿。",
+        "path": "audio/381_complete_q1.wav"
+    },
+    {
+        "text": "呜。",
+        "path": "audio/381_complete_q2.wav"
+    },
+    {
+        "text": "我晚上一个人在家，好想爸爸妈妈。",
+        "path": "audio/436_complete_q1.wav"
+    },
+    {
+        "text": "我把小熊抱在怀里。",
+        "path": "audio/436_complete_q2.wav"
+    },
+    {
+        "text": "别人强迫我分享零食，我不愿意。",
+        "path": "audio/382_complete_q1.wav"
+    },
+    {
+        "text": "想直接说不。",
+        "path": "audio/382_complete_q2.wav"
+    },
+    {
+        "text": "演讲比赛我落选了，好难过。",
+        "path": "audio/266_complete_q1.wav"
+    },
+    {
+        "text": "我准备了很久，还是没有选上。",
+        "path": "audio/266_complete_q2.wav"
+    },
+    {
+        "text": "今天在学校发生了好多好玩的事情。",
+        "path": "audio/698_interrupt_q1.wav"
+    },
+    {
+        "text": "我要。",
+        "path": "audio/698_interrupt_q2.wav"
+    },
+    {
+        "text": "能给我推荐一本好看的绘本吗。",
+        "path": "audio/714_interrupt_q1.wav"
+    },
+    {
+        "text": "我要去吃水果了。",
+        "path": "audio/714_interrupt_q2.wav"
+    },
+    {
+        "text": "我不想早睡，还想再玩会儿玩具。",
+        "path": "audio/837_pause_q1.wav"
+    },
+    {
+        "text": "看电视…… 不对，是玩积木，我还没拼完。",
+        "path": "audio/837_pause_q2.wav"
+    },
+    {
+        "text": "我不想刷牙，妈妈非要让我刷。",
+        "path": "audio/67_backchannel_q1.wav"
+    },
+    {
+        "text": "好。",
+        "path": "audio/67_backchannel_q2.wav"
+    },
+    {
+        "text": "没人跟我聊天，好安静。",
+        "path": "audio/557_incomplete_q1.wav"
+    },
+    {
+        "text": "我想说点。",
+        "path": "audio/557_incomplete_q2.wav"
+    },
+    {
+        "text": "我今天数学考了满分！。",
+        "path": "audio/766_pause_q1.wav"
+    },
+    {
+        "text": "老师还在...... 全班面前表扬我了。",
+        "path": "audio/766_pause_q2.wav"
+    },
+    {
+        "text": "我今天写了好久的作业，一动没动。。",
+        "path": "audio/218_complete_q1.wav"
+    },
+    {
+        "text": "好累呀。",
+        "path": "audio/218_complete_q2.wav"
+    },
+    {
+        "text": "今天在幼儿园认识了新的小朋友。",
+        "path": "audio/716_interrupt_q1.wav"
+    },
+    {
+        "text": "我要。",
+        "path": "audio/716_interrupt_q2.wav"
+    },
+    {
+        "text": "班里分组活动，我总是被剩下。。",
+        "path": "audio/799_pause_q1.wav"
+    },
+    {
+        "text": "大家都找好朋友... 我只能自己一组... 好难过。。",
+        "path": "audio/799_pause_q2.wav"
+    },
+    {
+        "text": "同桌今天对你好不好呀，有没有分享东西？。",
+        "path": "audio/211_complete_q1.wav"
+    },
+    {
+        "text": "朋友教我一道数学难题。",
+        "path": "audio/211_complete_q2.wav"
+    },
+    {
+        "text": "我听写错了好多字。",
+        "path": "audio/784_pause_q1.wav"
+    },
+    {
+        "text": "我想…… 我想…… 让老师失望了。",
+        "path": "audio/784_pause_q2.wav"
+    },
+    {
+        "text": "我总担心考试考不好，晚上都睡不好。",
+        "path": "audio/431_complete_q1.wav"
+    },
+    {
+        "text": "我记住了简单的公式。",
+        "path": "audio/431_complete_q2.wav"
+    },
+    {
+        "text": "蚂蚁为什么能搬起比自己大的东西。",
+        "path": "audio/309_complete_q1.wav"
+    },
+    {
+        "text": "我把蚂蚁放在树叶上。",
+        "path": "audio/309_complete_q2.wav"
+    },
+    {
+        "text": "这次英语考试我没及格，心里好难过。",
+        "path": "audio/518_incomplete_q1.wav"
+    },
+    {
+        "text": "我下次。",
+        "path": "audio/518_incomplete_q2.wav"
+    },
+    {
+        "text": "有人总嘲笑我，我心里特别难受。",
+        "path": "audio/485_complete_q1.wav"
+    },
+    {
+        "text": "特别难过。",
+        "path": "audio/485_complete_q2.wav"
+    },
+    {
+        "text": "我害怕黑，晚上不敢一个人睡。",
+        "path": "audio/662_interrupt_q1.wav"
+    },
+    {
+        "text": "接下来呢。",
+        "path": "audio/662_interrupt_q2.wav"
+    },
+    {
+        "text": "勤洗手能赶走细菌，不容易生病。",
+        "path": "audio/707_interrupt_q1.wav"
+    },
+    {
+        "text": "我觉得不对吧。",
+        "path": "audio/707_interrupt_q2.wav"
+    },
+    {
+        "text": "我写作业总拖拉，到晚上还写不完。",
+        "path": "audio/525_incomplete_q1.wav"
+    },
+    {
+        "text": "作业。",
+        "path": "audio/525_incomplete_q2.wav"
+    },
+    {
+        "text": "我不爱剪指甲，里面全是脏东西。",
+        "path": "audio/487_incomplete_q1.wav"
+    },
+    {
+        "text": "指尖。",
+        "path": "audio/487_incomplete_q2.wav"
+    },
+    {
+        "text": "写完作业你都是怎么收拾东西的呀？。",
+        "path": "audio/212_complete_q1.wav"
+    },
+    {
+        "text": "我把铅笔放进笔盒最下层。",
+        "path": "audio/212_complete_q2.wav"
+    },
+    {
+        "text": "有同学总欺负我，我好害怕。",
+        "path": "audio/286_complete_q1.wav"
+    },
+    {
+        "text": "想告诉爸爸妈妈。",
+        "path": "audio/286_complete_q2.wav"
+    },
+    {
+        "text": "我想让爸爸陪我搭积木，他总说没时间。",
+        "path": "audio/39_backchannel_q1.wav"
+    },
+    {
+        "text": "嗯。",
+        "path": "audio/39_backchannel_q2.wav"
+    },
+    {
+        "text": "马上要上小学了，我有点担心。",
+        "path": "audio/444_complete_q1.wav"
+    },
+    {
+        "text": "想认识新同学。",
+        "path": "audio/444_complete_q2.wav"
+    },
+    {
+        "text": "我不想读课文，觉得好枯燥。",
+        "path": "audio/259_complete_q1.wav"
+    },
+    {
+        "text": "我害怕读。",
+        "path": "audio/259_complete_q2.wav"
+    },
+    {
+        "text": "被老师误会了，我真的好委屈。",
+        "path": "audio/705_interrupt_q1.wav"
+    },
+    {
+        "text": "听我说听我说，我根本没做。",
+        "path": "audio/705_interrupt_q2.wav"
+    },
+    {
+        "text": "爸爸妈妈在外地工作，我特别想他们。",
+        "path": "audio/302_complete_q1.wav"
+    },
+    {
+        "text": "我常常翻看全家福。",
+        "path": "audio/302_complete_q2.wav"
+    },
+    {
+        "text": "我最好的朋友转学了，再也不能一起玩。",
+        "path": "audio/30_backchannel_q1.wav"
+    },
+    {
+        "text": "天哪。",
+        "path": "audio/30_backchannel_q2.wav"
+    },
+    {
+        "text": "我今天写作业写了好久好久。。",
+        "path": "audio/196_complete_q1.wav"
+    },
+    {
+        "text": "好累呀。",
+        "path": "audio/196_complete_q2.wav"
+    },
+    {
+        "text": "我被欺负了不敢告诉老师，怕被报复。",
+        "path": "audio/587_incomplete_q1.wav"
+    },
+    {
+        "text": "我好害怕。",
+        "path": "audio/587_incomplete_q2.wav"
+    },
+    {
+        "text": "你看天上飘着一个圆圆的东西。",
+        "path": "audio/139_incomplete_q1.wav"
+    },
+    {
+        "text": "小风筝。",
+        "path": "audio/139_incomplete_q2.wav"
+    },
+    {
+        "text": "妈妈不让我学画画，说影响学习。",
+        "path": "audio/411_complete_q1.wav"
+    },
+    {
+        "text": "好难过。",
+        "path": "audio/411_complete_q2.wav"
+    },
+    {
+        "text": "他们总抢我零食，我很委屈。",
+        "path": "audio/327_complete_q1.wav"
+    },
+    {
+        "text": "不会说。",
+        "path": "audio/327_complete_q2.wav"
+    },
+    {
+        "text": "我每次吃饭都只吃肉，不想吃菜。",
+        "path": "audio/346_complete_q1.wav"
+    },
+    {
+        "text": "好难吃。",
+        "path": "audio/346_complete_q2.wav"
+    }
+]

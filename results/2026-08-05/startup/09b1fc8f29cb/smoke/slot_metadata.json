@@ -1,0 +1,17 @@
+{
+  "status": "completed",
+  "phase": "smoke",
+  "slot": "startup",
+  "tasks": [
+    "asr",
+    "tts",
+    "omni"
+  ],
+  "deployment_fingerprint": "09b1fc8f29cbd59445eccd5d2b2352049a2bbde5cdce3986bc208e0444186853",
+  "expected_load_label": "unobserved",
+  "load_evidence": "none",
+  "started_at": "2026-08-05T09:13:01.714780+00:00",
+  "observations": [],
+  "finished_at": "2026-08-05T09:13:25.590346+00:00",
+  "accepted_with_observations": false
+}

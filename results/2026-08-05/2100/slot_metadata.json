@@ -1,0 +1,23 @@
+{
+  "status": "completed_with_observations",
+  "phase": "scheduled",
+  "slot": "2100",
+  "tasks": [
+    "asr",
+    "tts",
+    "omni"
+  ],
+  "deployment_fingerprint": "09b1fc8f29cbd59445eccd5d2b2352049a2bbde5cdce3986bc208e0444186853",
+  "expected_load_label": "unknown",
+  "load_evidence": "none",
+  "started_at": "2026-08-05T13:00:00.007592+00:00",
+  "observations": [
+    "tts: c4: attempts=136, successes=102, failures=34, timeouts=0, target_successes=100",
+    "tts: c8: attempts=200, successes=75, failures=125, timeouts=0, target_successes=104",
+    "tts: c16: attempts=208, successes=40, failures=168, timeouts=0, target_successes=112",
+    "omni: c8: attempts=104, successes=100, failures=4, timeouts=4, target_successes=104",
+    "omni: c16: attempts=208, successes=20, failures=188, timeouts=188, target_successes=112"
+  ],
+  "finished_at": "2026-08-05T13:49:49.597049+00:00",
+  "accepted_with_observations": true
+}

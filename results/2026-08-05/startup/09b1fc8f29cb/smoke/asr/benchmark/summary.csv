@@ -1,0 +1,6 @@
+﻿task,backend,concurrency,metric,count,mean,p95,success_count,failure_count,error_rate,timeout_rate,cer,omni_accuracy,throughput_rps,client_valid,invalid_reasons
+asr,bailian,1,confirmed_ttft_ms,1,3952.6524,3952.6524,1,0,0.0,0.0,0.1111111111111111,,0.19364252984825317,True,
+asr,bailian,1,provisional_ttft_ms,1,450.2582,450.2582,1,0,0.0,0.0,0.1111111111111111,,0.19364252984825317,True,
+asr,bailian,1,request_latency_ms,1,3985.696,3985.696,1,0,0.0,0.0,0.1111111111111111,,0.19364252984825317,True,
+asr,bailian,1,tail_latency_ms,1,221.9057,221.9057,1,0,0.0,0.0,0.1111111111111111,,0.19364252984825317,True,
+asr,bailian,1,ttft_ms,1,450.2582,450.2582,1,0,0.0,0.0,0.1111111111111111,,0.19364252984825317,True,

@@ -1,0 +1,402 @@
+[
+    {
+        "text": "一键上云，好像只支持极少部分app？",
+        "path": "audio/TOKEN_TEST_01_091__0.wav"
+    },
+    {
+        "text": "那从第三组里再称一次就能找出？",
+        "path": "audio/QA_GY_WYYL_003__3.wav"
+    },
+    {
+        "text": "那家瑜伽馆评价怎么样，然后环境好吗？",
+        "path": "audio/DH_YT_YTLY_02_045__1.wav"
+    },
+    {
+        "text": "这个实验是不是为了嘲讽啥？",
+        "path": "audio/QA_GUI_YDYL_008__4.wav"
+    },
+    {
+        "text": "帮我爸设置一个吃药提醒，他老忘",
+        "path": "audio/SYS_DYT_01_058__0.wav"
+    },
+    {
+        "text": "我挂的号是几点的，帮我看看",
+        "path": "audio/SYS_DYT_01_092__0.wav"
+    },
+    {
+        "text": "先给我科幻片的结果。",
+        "path": "audio/DH_YT_CYFF_02_014__1.wav"
+    },
+    {
+        "text": "那诺贝尔奖得主鲍林为啥大力提倡吃维C？",
+        "path": "audio/QA_JK_YDYL_012__1.wav"
+    },
+    {
+        "text": "综合来看推荐哪款？",
+        "path": "audio/DH_YT_YTLY_03_015__4.wav"
+    },
+    {
+        "text": "胜率多少？",
+        "path": "audio/DH_WD_LWWD_08_018__3.wav"
+    },
+    {
+        "text": "我的药什么时候吃",
+        "path": "audio/SYS_DYT_01_043__0.wav"
+    },
+    {
+        "text": "我的智能家居习惯配置是什么样的",
+        "path": "audio/SYS_DYT_01_067__0.wav"
+    },
+    {
+        "text": "去爱奇艺搜一下狂飙这部剧，帮我播放第一集",
+        "path": "audio/SYS_DYT_01_004__0.wav"
+    },
+    {
+        "text": "上海现在具体多少度？热不热？",
+        "path": "audio/DH_YT_CYFF_02_039__1.wav"
+    },
+    {
+        "text": "腾讯视频上有没有长津湖，有的话直接播放",
+        "path": "audio/SYS_DYT_01_005__0.wav"
+    },
+    {
+        "text": "哪一天最干燥？",
+        "path": "audio/QA_JJ_026__1.wav"
+    },
+    {
+        "text": "上海，携号转网过来有额外优惠吗？",
+        "path": "audio/DH_WD_LWWD_10_001__1.wav"
+    },
+    {
+        "text": "最近有啥热门娱乐新闻事件？简单摘要说说。",
+        "path": "audio/QA_GY_YDYL_008__1.wav"
+    },
+    {
+        "text": "需要马上去医院吗？",
+        "path": "audio/QA_JK_WYYL_003__1.wav"
+    },
+    {
+        "text": "现在还有人用这个实验吗？",
+        "path": "audio/QA_ZS_WYYL_015__3.wav"
+    },
+    {
+        "text": "那整个流程走下来大概要多久？",
+        "path": "audio/QA_ZS_WYYL_011__2.wav"
+    },
+    {
+        "text": "今天中国男足有比赛吗？对手是谁？",
+        "path": "audio/DH_WD_LWWD_08_016__0.wav"
+    },
+    {
+        "text": "接下来打谁？",
+        "path": "audio/DH_WD_LWWD_08_018__6.wav"
+    },
+    {
+        "text": "什么条件可以领取30G流量？",
+        "path": "audio/SYS_DYT_01_119__0.wav"
+    },
+    {
+        "text": "想调理一下身体，帮我挂个中医院的中医内科",
+        "path": "audio/SYS_DYT_01_089__0.wav"
+    },
+    {
+        "text": "我挂号花了多少钱",
+        "path": "audio/SYS_DYT_01_096__0.wav"
+    },
+    {
+        "text": "我最近总感觉疲劳，可能缺什么？",
+        "path": "audio/QA_GUI_YDYL_007__1.wav"
+    },
+    {
+        "text": "云机使用相机拍照时，无法放大缩小。",
+        "path": "audio/TOKEN_TEST_01_061__0.wav"
+    },
+    {
+        "text": "我想看电影。",
+        "path": "audio/ZJ_GY_CYX_01_023__0.wav"
+    },
+    {
+        "text": "最严重的一次是什么？原因是什么？",
+        "path": "audio/DH_WD_LWWD_03_019__1.wav"
+    },
+    {
+        "text": "要主任医师。",
+        "path": "audio/QA_JK_WYYL_006__1.wav"
+    },
+    {
+        "text": "那这种天气穿羽绒服合适吗？",
+        "path": "audio/QA_ZS_WYYL_010__3.wav"
+    },
+    {
+        "text": "今天的成交量相比昨天是放大还是缩小？",
+        "path": "audio/DH_WD_LWWD_02_037__3.wav"
+    },
+    {
+        "text": "帮我查一下这些装备的大致价格。",
+        "path": "audio/DH_DL_SWLJ_03_024__3.wav"
+    },
+    {
+        "text": "周末在家躺平，给我推个好看的电影呗？",
+        "path": "audio/DH_YT_YTLY_03_017__0.wav"
+    },
+    {
+        "text": "看看我挂的是什么科",
+        "path": "audio/SYS_DYT_01_094__0.wav"
+    },
+    {
+        "text": "会下雨吗？需不需要带伞？",
+        "path": "audio/QA_GUI_YDYL_001__2.wav"
+    },
+    {
+        "text": "眼睛不太舒服，帮我挂个眼科看看",
+        "path": "audio/SYS_DYT_01_087__0.wav"
+    },
+    {
+        "text": "如何注册联通云手机服务？",
+        "path": "audio/SYS_DYT_01_112__0.wav"
+    },
+    {
+        "text": "我想看电影。",
+        "path": "audio/ZJ_GY_KSP_01_021__0.wav"
+    },
+    {
+        "text": "今天要吃哪些药，帮我查一下",
+        "path": "audio/SYS_DYT_01_047__0.wav"
+    },
+    {
+        "text": "查一下下周五从上海飞三亚的机票",
+        "path": "audio/SYS_DYT_01_107__0.wav"
+    },
+    {
+        "text": "哪一天最干燥？",
+        "path": "audio/QA_GY_WYYL_004__1.wav"
+    },
+    {
+        "text": "需要提前预约吗？还是直接过去就行？",
+        "path": "audio/QA_GUI_YDYL_002__3.wav"
+    },
+    {
+        "text": "会下雨吗？需不需要带伞",
+        "path": "audio/QA_GY_YDYL_001__2.wav"
+    },
+    {
+        "text": "有没有同仁医院的？",
+        "path": "audio/QA_JK_WYYL_007__1.wav"
+    },
+    {
+        "text": "帮我挂上海瑞金医院的皮肤科，明天上午。",
+        "path": "audio/ZJ_JK_GH_002__0.wav"
+    },
+    {
+        "text": "推荐几部好看的科幻片",
+        "path": "audio/SYS_DYT_01_121__0.wav"
+    },
+    {
+        "text": "它想说明量子力学的啥原理？",
+        "path": "audio/QA_JJ_022__2.wav"
+    },
+    {
+        "text": "帮我生成吃药提醒。",
+        "path": "audio/ZJ_JK_CYTX_004__0.wav"
+    },
+    {
+        "text": "胃疼吃什么能缓解一下",
+        "path": "audio/SYS_DYT_01_012__0.wav"
+    },
+    {
+        "text": "建议穿什么衣服",
+        "path": "audio/QA_JJ_001__1.wav"
+    },
+    {
+        "text": "北京今天多少度啊？",
+        "path": "audio/DH_WD_LWWD_01_021__0.wav"
+    },
+    {
+        "text": "有没有九十年代的经典港片推荐",
+        "path": "audio/SYS_DYT_01_130__0.wav"
+    },
+    {
+        "text": "具体哪天最冷？",
+        "path": "audio/QA_ZS_WYYL_014__1.wav"
+    },
+    {
+        "text": "那帮我租一辆SUV，从11号开始租3天。",
+        "path": "audio/DH_DL_SWLJ_04_036__3.wav"
+    },
+    {
+        "text": "和碳达峰有什么区别？",
+        "path": "audio/DH_WD_JCWD_01_012__1.wav"
+    },
+    {
+        "text": "身上起了好多红疹特别痒怎么办",
+        "path": "audio/SYS_DYT_01_017__0.wav"
+    },
+    {
+        "text": "跟昨天比是变暖了还是变冷了？",
+        "path": "audio/DH_WD_LWWD_01_021__2.wav"
+    },
+    {
+        "text": "附近有什么适合带孩子吃饭的餐厅推荐吗？",
+        "path": "audio/DH_WD_LWWD_07_017__6.wav"
+    },
+    {
+        "text": "开篇那句经典台词是啥来着？",
+        "path": "audio/QA_ZS_WYYL_016__3.wav"
+    },
+    {
+        "text": "30G流量要领取的问题，能不能自动到账",
+        "path": "audio/TOKEN_TEST_01_098__0.wav"
+    },
+    {
+        "text": "把这两个推荐分开告诉我。",
+        "path": "audio/DH_YT_CYFF_02_010__1.wav"
+    },
+    {
+        "text": "这些事故对航班准点率有影响吗？",
+        "path": "audio/DH_WD_LWWD_03_019__4.wav"
+    },
+    {
+        "text": "它的市盈率现在是多少？",
+        "path": "audio/QA_GY_WYYL_015__2.wav"
+    },
+    {
+        "text": "帮我预约一个全身体检。",
+        "path": "audio/QA_GUI_YDYL_007__3.wav"
+    },
+    {
+        "text": "帮我对比一下两个考试的区别。",
+        "path": "audio/DH_YT_CYFF_02_023__3.wav"
+    },
+    {
+        "text": "上个月哪个电器耗电最多？",
+        "path": "audio/ZJ_JJ_XGCX_004__0.wav"
+    },
+    {
+        "text": "老是忘记吃药，帮我弄个提醒",
+        "path": "audio/SYS_DYT_01_052__0.wav"
+    },
+    {
+        "text": "他为什么能驾驭这么大的科幻制作？",
+        "path": "audio/QA_GY_YDYL_011__1.wav"
+    },
+    {
+        "text": "夏令时期间，伦敦的日落时间大概几点？",
+        "path": "audio/DH_WD_LWWD_04_019__3.wav"
+    },
+    {
+        "text": "云手机关机后重启失败怎么办？",
+        "path": "audio/TOKEN_TEST_01_031__0.wav"
+    },
+    {
+        "text": "马尔克斯的《百年孤独》讲啥的？",
+        "path": "audio/DH_WD_JCWD_01_020__0.wav"
+    },
+    {
+        "text": "按预算3000元筛选。",
+        "path": "audio/DH_DL_SWLJ_03_024__4.wav"
+    },
+    {
+        "text": "中国最早记录这个定理的古书是哪本？",
+        "path": "audio/DH_WD_JCWD_01_021__3.wav"
+    },
+    {
+        "text": "帮我查一下话费还剩多少",
+        "path": "audio/CK_GUI_FHCK_00_101__0.wav"
+    },
+    {
+        "text": "知道了，希望看电影能让我放松点。",
+        "path": "audio/QA_GY_YDYL_003__1.wav"
+    },
+    {
+        "text": "帮我打开吃药提醒详情看看。",
+        "path": "audio/QA_JK_WYYL_012__1.wav"
+    },
+    {
+        "text": "那次管制持续了多久？车辆是如何分流的？",
+        "path": "audio/DH_WD_LWWD_03_029__2.wav"
+    },
+    {
+        "text": "相关责任人员怎么处理的？",
+        "path": "audio/DH_WD_LWWD_03_019__3.wav"
+    },
+    {
+        "text": "阿莫西林能和布洛芬一起吃吗",
+        "path": "audio/SYS_DYT_01_014__0.wav"
+    },
+    {
+        "text": "那帮我租一辆SUV，从11号开始租3天。",
+        "path": "audio/QA_GUI_YDYL_006__3.wav"
+    },
+    {
+        "text": "播放周杰伦的《晴天》。",
+        "path": "audio/DH_YT_CYFF_01_027__0.wav"
+    },
+    {
+        "text": "如果在室外空旷地方打呢？",
+        "path": "audio/DH_WD_JCWD_01_032__4.wav"
+    },
+    {
+        "text": "应用分身",
+        "path": "audio/SYS_DYT_01_116__0.wav"
+    },
+    {
+        "text": "好的，那我们待会就过去，谢谢！",
+        "path": "audio/DH_WD_LWWD_07_017__7.wav"
+    },
+    {
+        "text": "帮我交100元话费",
+        "path": "audio/CK_GUI_FHCK_00_001__0.wav"
+    },
+    {
+        "text": "这场是什么赛事？",
+        "path": "audio/DH_WD_LWWD_08_016__4.wav"
+    },
+    {
+        "text": "那猫到底死没死？",
+        "path": "audio/QA_GY_YDYL_007__1.wav"
+    },
+    {
+        "text": "小孩有点发烧，帮我挂今天儿童医院儿科的号",
+        "path": "audio/SYS_DYT_01_088__0.wav"
+    },
+    {
+        "text": "再帮我查一下这家店的招牌菜和人均消费。",
+        "path": "audio/DH_YT_CYFF_02_011__1.wav"
+    },
+    {
+        "text": "据说毕达哥拉斯为了这个杀了一百头牛？",
+        "path": "audio/DH_WD_JCWD_01_021__5.wav"
+    },
+    {
+        "text": "相比上周，湿度是上升还是下降了？",
+        "path": "audio/QA_GY_WYYL_004__2.wav"
+    },
+    {
+        "text": "帮我记住我每天需要服用维生素D。",
+        "path": "audio/QA_GUI_YDYL_007__0.wav"
+    },
+    {
+        "text": "打开客厅灯。",
+        "path": "audio/ZJ_JJ_SBKG_001__0.wav"
+    },
+    {
+        "text": "那从第三组里再称一次就能找出？",
+        "path": "audio/QA_GUI_WYYL_005__3.wav"
+    },
+    {
+        "text": "我今天心情不好，帮我推荐几部电影。",
+        "path": "audio/ZJ_GY_CYX_01_021__0.wav"
+    },
+    {
+        "text": "有没有人研究过这事？",
+        "path": "audio/DH_WD_JCWD_01_035__5.wav"
+    },
+    {
+        "text": "最近吃了好几种药怕搞混，帮我建个吃药提醒",
+        "path": "audio/SYS_DYT_01_056__0.wav"
+    },
+    {
+        "text": "那大额存单呢？利率会不会高点？",
+        "path": "audio/DH_WD_LYWD_03_001__1.wav"
+    }
+]

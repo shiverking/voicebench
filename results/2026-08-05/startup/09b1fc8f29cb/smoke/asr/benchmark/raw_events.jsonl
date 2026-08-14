@@ -1,0 +1,6 @@
+{"request_id": "c1-wave-1-0000", "name": "input_first_frame_sent", "timestamp_ns": 1046379875869300, "payload": {}}
+{"request_id": "c1-wave-1-0000", "name": "output_first_provisional_text", "timestamp_ns": 1046380326127500, "payload": {}}
+{"request_id": "c1-wave-1-0000", "name": "user_speech_end", "timestamp_ns": 1046383635869300, "payload": {}}
+{"request_id": "c1-wave-1-0000", "name": "output_first_nonempty_text", "timestamp_ns": 1046383828521700, "payload": {}}
+{"request_id": "c1-wave-1-0000", "name": "output_final_text", "timestamp_ns": 1046383857775000, "payload": {}}
+{"request_id": "c1-wave-1-0000", "name": "request_done", "timestamp_ns": 1046383861565300, "payload": {}}

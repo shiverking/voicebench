@@ -1,0 +1,39 @@
+backend: bailian
+region: cn-beijing
+
+# Credentials are read from the process environment. Never put their values here.
+api_key_env: DASHSCOPE_API_KEY
+workspace_id_env: DASHSCOPE_WORKSPACE_ID
+
+models:
+  asr: qwen3-asr-flash-realtime-2026-02-10
+  tts: qwen3-tts-instruct-flash-realtime-2026-01-22
+  omni: qwen3-omni-flash-realtime
+
+concurrency: [1, 2, 4, 8, 16]
+audio_chunk_ms: 40
+tts_text_chunk_chars: 5
+tts_text_chunk_interval_ms: 50
+tts_voice: Cherry
+tts_sample_rate: 24000
+
+timeouts:
+  connect_s: 10
+  first_output_s: 20
+  complete_s: 180
+
+cpu_limit: 80
+frame_drift_p95_limit_ms: 15
+start_skew_limit_ms: 15
+seed: 20260729
+
+omni_states:
+  - 拒识
+  - 已说完
+  - 继续等待
+
+omni_system_prompt: >-
+  判断用户语音的状态，只能输出一个标签：拒识、已说完、继续等待。
+  拒识表示用户只是附和、让助手继续或没有提出新意图；
+  已说完表示用户表达了完整的新意图；
+  继续等待表示用户的新意图尚未表达完整。

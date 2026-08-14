@@ -1,0 +1,48 @@
+benchmark_config: bailian.yaml
+manifest: datasets/audio_latency_eval/manifest.jsonl
+results_root: results
+
+timezone: Asia/Shanghai
+duration_hours: 24
+schedule:
+  - "00:00"
+  - "03:00"
+  - "06:00"
+  - "09:00"
+  - "12:00"
+  - "15:00"
+  - "18:00"
+  - "21:00"
+
+concurrency: [1, 2, 4, 8, 16]
+target_requests: 100
+warmup_waves: 2
+min_waves: 2
+cooldown_seconds: 60
+startup_proximity_minutes: 60
+
+# Preserve benchmark anomalies in reports without stopping the 24-hour campaign.
+client_validity_policy: warn
+request_failure_policy: record
+
+expected_counts:
+  asr: 100
+  tts: 100
+  omni: 100
+
+# These are expectations only. Server-side load evidence is unavailable.
+expected_load_labels:
+  "0000": unknown
+  "0300": unknown
+  "0600": unknown
+  "0900": unknown
+  "1200": unknown
+  "1500": unknown
+  "1800": unknown
+  "2100": unknown
+
+dataset:
+  asr_tts_zip: audio-latency-eval/20260729_audio_latency_eval_datasets/asr_tts.zip
+  omni_zip: audio-latency-eval/20260729_audio_latency_eval_datasets/omni.zip
+  extracted_root: datasets/upstream
+  output_root: datasets/audio_latency_eval

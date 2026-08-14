@@ -1,0 +1,21 @@
+﻿task,backend,concurrency,metric,count,mean,p95,success_count,failure_count,error_rate,timeout_rate,cer,omni_accuracy,throughput_rps,client_valid,invalid_reasons
+omni,bailian,1,post_input_ttft_ms,100,354.690736,475.68776999999994,100,0,0.0,0.0,,,0.20400272539807426,False,frame drift P95 15.377 ms > 15.000 ms
+omni,bailian,1,request_ttft_ms,100,3518.690736,5659.091195,100,0,0.0,0.0,,,0.20400272539807426,False,frame drift P95 15.377 ms > 15.000 ms
+omni,bailian,1,state_latency_ms,100,359.271273,501.4263599999999,100,0,0.0,0.0,,,0.20400272539807426,False,frame drift P95 15.377 ms > 15.000 ms
+omni,bailian,1,ttft_ms,100,3518.690736,5659.091195,100,0,0.0,0.0,,,0.20400272539807426,False,frame drift P95 15.377 ms > 15.000 ms
+omni,bailian,2,post_input_ttft_ms,100,391.264122,480.36325500000004,100,0,0.0,0.0,,,0.33668622059206715,False,frame drift P95 15.182 ms > 15.000 ms
+omni,bailian,2,request_ttft_ms,100,3555.264122,5823.255139999999,100,0,0.0,0.0,,,0.33668622059206715,False,frame drift P95 15.182 ms > 15.000 ms
+omni,bailian,2,state_latency_ms,100,395.1632,482.089045,100,0,0.0,0.0,,,0.33668622059206715,False,frame drift P95 15.182 ms > 15.000 ms
+omni,bailian,2,ttft_ms,100,3555.264122,5823.255139999999,100,0,0.0,0.0,,,0.33668622059206715,False,frame drift P95 15.182 ms > 15.000 ms
+omni,bailian,4,post_input_ttft_ms,100,429.975299,778.1161099999999,100,0,0.0,0.0,,,0.5785344013697029,False,c4-wave-21 start skew 25.287 ms > 15.000 ms
+omni,bailian,4,request_ttft_ms,100,3593.975299,5795.122235,100,0,0.0,0.0,,,0.5785344013697029,False,c4-wave-21 start skew 25.287 ms > 15.000 ms
+omni,bailian,4,state_latency_ms,100,433.47475299999996,790.91186,100,0,0.0,0.0,,,0.5785344013697029,False,c4-wave-21 start skew 25.287 ms > 15.000 ms
+omni,bailian,4,ttft_ms,100,3593.975299,5795.122235,100,0,0.0,0.0,,,0.5785344013697029,False,c4-wave-21 start skew 25.287 ms > 15.000 ms
+omni,bailian,8,post_input_ttft_ms,100,331.583063,508.13075999999995,100,4,0.038461538461538464,0.038461538461538464,,,0.9884541497743724,False,c8-wave-3 start skew 16.983 ms > 15.000 ms | c8-wave-4 start skew 15.121 ms > 15.000 ms
+omni,bailian,8,request_ttft_ms,100,3512.3830629999998,5780.334054999999,100,4,0.038461538461538464,0.038461538461538464,,,0.9884541497743724,False,c8-wave-3 start skew 16.983 ms > 15.000 ms | c8-wave-4 start skew 15.121 ms > 15.000 ms
+omni,bailian,8,state_latency_ms,100,337.10748,510.60665,100,4,0.038461538461538464,0.038461538461538464,,,0.9884541497743724,False,c8-wave-3 start skew 16.983 ms > 15.000 ms | c8-wave-4 start skew 15.121 ms > 15.000 ms
+omni,bailian,8,ttft_ms,100,3512.3830629999998,5780.334054999999,100,4,0.038461538461538464,0.038461538461538464,,,0.9884541497743724,False,c8-wave-3 start skew 16.983 ms > 15.000 ms | c8-wave-4 start skew 15.121 ms > 15.000 ms
+omni,bailian,16,post_input_ttft_ms,108,339.4176212962963,465.3770649999999,108,20,0.15625,0.15625,,,1.4133918302709263,False,c16-wave-1 start skew 24.298 ms > 15.000 ms | c16-wave-2 start skew 20.536 ms > 15.000 ms | c16-wave-3 start skew 15.164 ms > 15.000 ms | c16-wave-7 start skew 27.596 ms > 15.000 ms
+omni,bailian,16,request_ttft_ms,108,3494.2324361111114,5814.17711,108,20,0.15625,0.15625,,,1.4133918302709263,False,c16-wave-1 start skew 24.298 ms > 15.000 ms | c16-wave-2 start skew 20.536 ms > 15.000 ms | c16-wave-3 start skew 15.164 ms > 15.000 ms | c16-wave-7 start skew 27.596 ms > 15.000 ms
+omni,bailian,16,state_latency_ms,108,348.03526944444445,512.1836549999999,108,20,0.15625,0.15625,,,1.4133918302709263,False,c16-wave-1 start skew 24.298 ms > 15.000 ms | c16-wave-2 start skew 20.536 ms > 15.000 ms | c16-wave-3 start skew 15.164 ms > 15.000 ms | c16-wave-7 start skew 27.596 ms > 15.000 ms
+omni,bailian,16,ttft_ms,108,3494.2324361111114,5814.17711,108,20,0.15625,0.15625,,,1.4133918302709263,False,c16-wave-1 start skew 24.298 ms > 15.000 ms | c16-wave-2 start skew 20.536 ms > 15.000 ms | c16-wave-3 start skew 15.164 ms > 15.000 ms | c16-wave-7 start skew 27.596 ms > 15.000 ms
